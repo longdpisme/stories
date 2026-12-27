@@ -14,9 +14,10 @@ Thị trấn hư cấu ven hồ thủy điện, vùng đồi, không nêu tỉnh
 - Nhà cấp bốn trên đỉnh dốc, một phòng, **mái tôn**, không trần cách âm. Mưa là nghe như rang ngô.
 - Bàn đọc, micro cổ ngỗng, máy phát ra loa, máy băng cassette. Kho băng ở phòng sau, xếp theo ngày.
 - Bộ hẹn giờ do ông Lâm lắp: một đường bật máy phát lúc 04:55, một đường cho máy băng, thường để tắt.
-- Hai chìa khóa: ông Thuần một chiếc, ông Lâm một chiếc.
+- Hai chìa khóa: ông Thuần một chiếc, ông Lâm một chiếc. Sau án mạng, cô Thắm giữ một chiếc đánh mới.
+- Chân micro dán mảnh giấy ông Thuần viết: "BẾN MỚI. KHÔNG PHẢI KHU PHỐ BA."
 - Bản tin 5 giờ sáng, đọc trực tiếp, chừng mười hai phút. Ông Thuần tới từ 04:45.
-- Đối diện là hàng xôi bà Sáu. Loa treo trên cột điện ngay trước hàng.
+- Đối diện là hàng xôi bà Sáu. Loa treo trên cột điện ngay trước hàng. Từ tập 4, hàng dời sang mái hiên phòng phát thanh.
 
 ## Nơi khác
 

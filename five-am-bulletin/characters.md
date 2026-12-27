@@ -4,7 +4,7 @@ Tuổi tính ở hiện tại. Lộ bí mật từng người, xem thêm [truth.
 
 ## Hạ, 34 tuổi, người kể chuyện
 
-- **Ngoại hình:** gầy, tóc ngắn ngang tai, mắt hay nheo khi lắng nghe. Áo sơ mi rộng, tai nghe lớn luôn đeo ở cổ. Sẹo nhỏ ở ngón trỏ trái do dao cắt băng.
+- **Ngoại hình:** gầy, tóc ngắn ngang tai, mắt hay nheo khi lắng nghe. Áo sơ mi rộng, tai nghe lớn luôn đeo ở cổ. Sẹo ở ngón trỏ trái: vết dao cắt băng đè lên vết Khải khâu năm mười tuổi.
 - **Tính cách:** kiên nhẫn với âm thanh, nóng nảy với người. Hay pha trò khi sợ.
 - **Hoàn cảnh:** phục chế băng ghi âm ở thành phố. Rời nhà năm 19 tuổi. Mẹ mất tích năm Hạ 14 tuổi, cô tin mẹ bỏ mình.
 - **Lý do phá án:** cha là nghi phạm số một. Cô nghe ra điều công an chưa nghe ra.
@@ -46,7 +46,7 @@ Mở đầu tập 1:
 - **Ngoại hình:** nhỏ nhắn, tóc tết một bím, áo y tá trắng, đôi dép quai xanh.
 - **Tính cách:** nhanh nhẹn, cứng đầu, không bỏ ai lại phía sau.
 - **Vai trò:** y tá trạm y tế, người kẹt lại trong phố cũ. Cả thị trấn tin bà bỏ chồng con.
-- **Giọng nói:** hay hát nhỏ khi làm việc. Chỉ xuất hiện trong ký ức.
+- **Giọng nói:** nhanh, nói một hơi, hay hát nhỏ khi làm việc. Câu cửa miệng: "xong béng". Xuất hiện trong ký ức, và trong cuộn băng cũ ở 10.3.
 
 ## Ông Thuần, 68 tuổi, nạn nhân
 
@@ -86,12 +86,16 @@ Mở đầu tập 1:
 - **Ngoại hình:** gầy nhẳng, áo khoác giao hàng, móng tay cắn cụt.
 - **Tính cách:** hiền, yếu đuối, thương chú mà hay nói dối chú.
 - **Vai trò:** cháu và người thân duy nhất của ông Thuần, giữ kho băng sau khi ông mất.
-- **Điều giấu:** bán băng cũ để trả nợ.
+- **Điều giấu:** bán băng cũ để trả nợ. Nợ vì vay tiền làm răng giả cho chú.
+- **Anh không biết:** hai mươi năm trước, bà Miên quay lại phố cũ là để tìm anh. Biết ở 8.3.
 - **Giọng nói:** lí nhí, hay bỏ lửng câu.
 
 ## Vai phụ
 
 - **Bà Sáu, 59 tuổi:** bán xôi đối diện phòng phát thanh. Tròn trịa, nón lá, tạp dề hoa. Nói liến thoắng. Có con gái làm xa, sáng nào cũng gửi tin nhắn thoại.
 - **Cô Thắm, 31 tuổi:** cán bộ văn hóa, quản lý phòng phát thanh trên giấy tờ. Kính cận, cặp hồ sơ. Nói chuẩn từng tên gọi hành chính. Về thị trấn sáu năm.
+- **Thiếu tá Hưng, chừng 45 tuổi:** điều tra viên của tỉnh. Áo phẳng phiu, để người ta ngồi im tới khi tự nói. Công bằng, không ghét ai, không thương ai.
+- **Ông Tám, 61 tuổi:** dẫn đầu đám đông ở tập 1, 2. Từ tập 7 thôi chắc chắn, sơn lại cổng cho ông Lâm.
+- **Bà cụ mẹ ông Tám, 86 tuổi:** lẫn, mà nghe ra bản tin giả trước cả Hạ.
 - **Ông Bảy Lưới, 70 tuổi:** đánh cá, thấy xác. Móm, đen nhẻm, nói chậm.
 - **Ông Hòa:** chủ tịch xã ngày sơ tán, đã mất tám năm. Chỉ được nhắc tên.
