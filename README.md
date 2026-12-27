@@ -8,7 +8,7 @@ Truyện viết cùng AI, từng tập một, qua hỏi đáp. Bản chữ viế
 
 | Truyện | Thể loại | Đang ở đâu | Việc tiếp theo |
 | --- | --- | --- | --- |
-| [Bản tin năm giờ](five-am-bulletin/) | Trinh thám, 10 tập | Xong hồ sơ và dàn ý. Chưa viết tập nào | Viết tập 1 |
+| [Bản tin năm giờ](five-am-bulletin/) | Trinh thám, 10 tập | Xong [tập 1](five-am-bulletin/episodes/01.md) trên 10 tập | Viết tập 2 |
 
 Mỗi PR viết xong một tập thì sửa dòng của truyện đó trong bảng.
 
@@ -29,7 +29,7 @@ Mỗi PR viết xong một tập thì sửa dòng của truyện đó trong bả
 2. AI mở PR nháp. An duyệt từng phần: goals, solution, plan, rồi lời văn.
 3. An merge. Bước chi tiết: [AGENTS.md#build-a-feature](AGENTS.md#build-a-feature).
 
-Mỗi tập dài 4.000 đến 5.500 tiếng, cho 25 đến 35 phút audio. Đếm bằng `wc -w <story>/episodes/01.md`.
+Mỗi tập dài 5.000 đến 6.500 tiếng, cho 25 đến 35 phút audio. Đếm bằng `wc -w <story>/episodes/01.md`.
 
 ## Thêm truyện mới
 

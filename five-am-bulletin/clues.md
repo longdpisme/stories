@@ -25,6 +25,7 @@ Số chương theo [outline.md](outline.md). Lời giải: [truth.md](truth.md).
 | M19 | Thuốc ngủ trong máu ông Thuần | Người có thuốc, pha được vào trà | Thật | 7.3 | 9.2 |
 | M20 | Băng thú nhận: "người đã ký tên vẫn sống" | Động cơ, hung thủ là người ký còn sống | Thật | 8.3 | 9.2 |
 | M21 | Giấy sơ tán có ba chữ ký, dòng của trạm y tế có "đâu vào đó" | Còn hai người, so chữ thì ra Khải | Thật | 9.1 | 9.2 |
+| M22 | Hai mươi năm ông Thuần tránh mặt ông Lâm, như là sợ | Ông Thuần có lỗi với nhà Hạ | Thật | 1.1 | 8.3 |
 
 ## Giữ công bằng
 
