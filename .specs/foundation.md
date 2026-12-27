@@ -36,10 +36,23 @@ Nơi An và AI cùng viết truyện qua hỏi đáp. Một repo, nhiều truy�
 
 ### Approach
 
-[Parts of the product, how they fit together. Code: where they run, where the data lives.]
+Mọi thứ là Markdown. Mỗi truyện một thư mục ở gốc repo, tên tiếng Anh:
+
+```text
+README.md              danh sách truyện, tập đang viết, việc tiếp theo
+<story>/
+  characters.md        nhân vật: ngoại hình, tính cách, bí mật, giọng nói
+  setting.md           địa điểm, thời gian, không khí
+  outline.md           dàn ý từng tập, từng chương
+  episodes/01.md       lời văn, mỗi tập một file
+```
+
+- Truyện cần thêm file riêng thì thêm trong thư mục của nó. Trinh thám có thêm lời giải và bảng manh mối.
+- Audio và truyện tranh sau này: thư mục con `audio/`, `comic/` trong cùng truyện, dùng chung hồ sơ.
+- Mỗi tập là một feature, một PR: AI hỏi, An chọn, AI viết, An duyệt.
+- Đếm độ dài: `wc -w <story>/episodes/01.md`. Tiếng Việt viết rời từng tiếng, nên số từ là số tiếng.
 
 ### Decisions
 
-<!-- Choices for the whole project. A choice for one feature goes in its own spec. -->
-
-- **[Format, tools, style, or language, framework and hosting].** Why: [reason]. Rejected: [alternative, and why].
+- **Chung một repo.** Why: chung quy trình, tìm một chỗ. Rejected: mỗi truyện một repo, vì phải chép luật và đồng bộ nhiều nơi.
+- **Bản chữ là gốc.** Why: sửa chữ rẻ hơn sửa tranh hay audio. Rejected: viết thẳng kịch bản audio, vì khó chuyển sang tranh.
