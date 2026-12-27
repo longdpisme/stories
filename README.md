@@ -144,7 +144,3 @@ Without a secret, `review` shows as skipped, not as passed.
 2. Settings > Secrets and variables > Actions: add the result as `AI_REVIEW_TOKEN`.
 
 PRs from forks are skipped. Large PRs and frequent pushes cost more. Private repos also use GitHub Actions minutes. Turn off: delete the secret.
-
-## License
-
-[MIT](LICENSE). Projects made from this template may delete it and use any license.

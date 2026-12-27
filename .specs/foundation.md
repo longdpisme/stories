@@ -2,32 +2,35 @@
 
 ## Goals
 
-[What it is, who it is for, what problem it solves. One or two sentences.]
+Nơi An và AI cùng viết truyện qua hỏi đáp. Một repo, nhiều truyện. Bản chữ viết trước, truyện tranh và audio chuyển thể từ bản chữ.
 
 ### In scope
 
-<!-- Version 1 only. Details live in .specs/<feat>.md. -->
-
-- [A feature that version 1 must have.]
+- Mỗi truyện là một dự án riêng: hồ sơ truyện, dàn ý, các tập.
+- Truyện đầu tiên: tiểu thuyết trinh thám, xem [detective-outline.md](detective-outline.md).
+- Mỗi tập hình thành qua hỏi đáp: AI hỏi, An chọn, AI viết, An duyệt.
+- Mỗi tập đủ cho 25 đến 35 phút audio.
 
 ### Out of scope
 
-- [What version 1 leaves out on purpose.]
+- Vẽ truyện tranh, thu audio. Làm sau, từ bản chữ đã duyệt.
+- Trang web hay ứng dụng để đọc truyện.
 
 ### Constraints
 
-- [For example: free to run, stores no personal data.]
+- Repo public: ai cũng đọc được dàn ý, kể cả lời giải. An chấp nhận.
+- Không có giấy phép mở: người khác không được tự ý dùng lại truyện.
+- Nhân vật và vụ án là hư cấu. Không dùng người thật, vụ án thật có thể nhận ra.
 
 ### Acceptance criteria
 
-<!-- No code? Replace these two. -->
-
-- [ ] A fresh clone runs with the commands listed in [AGENTS.md#commands](../AGENTS.md#commands).
-- [ ] GitHub runs lint, type check, tests and build on every PR.
+- [ ] Khi thêm truyện mới, thì không phải sửa hay chuyển file của truyện cũ.
+- [ ] Khi một phiên AI mới chỉ đọc repo, thì nó nói đúng truyện nào đang ở tập mấy và việc tiếp theo là gì.
+- [ ] Khi cần chuyển thể một tập, thì ngoại hình nhân vật, bối cảnh và diễn biến đều tìm được trong thư mục của truyện đó.
 
 ### Open questions
 
-- [What is undecided, and what is assumed for now.]
+- Độ dài mỗi tập: tạm tính 4.000 đến 5.500 tiếng. Đây là ước lượng. Chỉnh sau khi đọc thử tập 1.
 
 ## Solution
 
