@@ -27,6 +27,7 @@ Hồ sơ và dàn ý cho tiểu thuyết trinh thám đầu tiên. Chốt lời 
 - [x] Khi dò từng dòng trong bảng manh mối, thì manh mối nào cũng có tập xuất hiện và tập giải.
 - [x] Khi so dòng thời gian thật với lời khai của từng nhân vật, thì chỗ lệch nào cũng có lý do ghi sẵn.
 - [x] Khi xem dàn ý một tập bất kỳ, thì tập đó có 2 đến 3 chương, và tập 1 đến 9 kết bằng một nút thắt.
+- [x] Khi đọc câu mở và chương đầu của một tập bất kỳ, thì có ngay nguy hiểm, xung đột hoặc câu hỏi. Không mở bằng tả cảnh hay hồi tưởng.
 - [x] Khi đọc phần người phá án, thì lý do riêng và cách người đó có được thông tin mà không cần quyền công an đều rõ.
 
 ## Solution
@@ -41,7 +42,12 @@ Tên tạm: **Bản tin năm giờ**. Thư mục `five-am-bulletin/`. Truyện k
 
 Hạ tự kể, xưng "tôi", như truyện audio trên TikTok:
 
-- Mở mỗi tập bằng một câu gây tò mò, vào chuyện ngay. Không tả cảnh dài ở đầu.
+- Kịch tính ngay từ đầu, để người nghe không lướt qua:
+  - Câu đầu tiên: nguy hiểm, cáo buộc hoặc điều vô lý.
+  - 30 giây đầu, khoảng 80 tiếng: rõ ai gặp nguy, mất gì, và một câu hỏi chưa có lời đáp.
+  - 3 phút đầu: đang ở giữa một cuộc đối đầu. Lai lịch, phong cảnh, ký ức kể sau, xen vào hành động.
+- Mỗi chương kết bằng một bước ngoặt nhỏ. Tập kết bằng nút thắt lớn.
+- Câu mở không lộ điều Hạ chưa biết ở tập trước.
 - Câu ngắn, giọng nói chuyện, nghe một lần là hiểu.
 - Lời thoại nhiều. Nghe là biết ai đang nói, không cần nhìn chữ.
 - "Tôi" chỉ kể điều mình thấy, nghe, nghĩ lúc đó. Việc xảy ra khi Hạ vắng mặt: qua lời người khác hoặc suy luận.

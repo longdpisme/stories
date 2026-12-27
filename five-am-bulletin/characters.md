@@ -15,15 +15,23 @@ Tuổi tính ở hiện tại. Lộ bí mật từng người, xem thêm [truth.
 
 ### Mẫu giọng kể
 
-> Cha tôi gọi cho tôi đúng ba lần trong mười lăm năm. Lần thứ nhất, báo bà nội mất. Lần thứ hai, bấm nhầm. Lần thứ ba, ông nói: "Người ta bảo cha giết người."
+Mở đầu tập 1:
+
+> "Người ta bảo cha giết người."
+>
+> Đó là câu đầu tiên cha nói với tôi sau bốn năm.
 >
 > Tôi hỏi: "Rồi cha có giết không?"
 >
-> Đầu dây bên kia im. Nghề của tôi là nghe băng cũ, nên tôi biết có nhiều kiểu im lắm. Có kiểu im vì hết băng. Có kiểu im vì ai đó đã cắt mất một đoạn.
+> Đầu dây bên kia im. Tôi đếm. Một. Hai. Ba. Đến giây thứ bảy thì có tiếng đập cửa. Rầm. Rầm. Ai đó quát tên cha tôi.
 >
-> Cha tôi im kiểu thứ hai.
+> Máy tắt.
 >
-> Tôi tắt máy, xếp hai bộ quần áo, và mua vé xe về cái nơi tôi đã thề không bao giờ quay lại.
+> Người chết là ông Thuần, người đọc loa phát thanh. Năm giờ sáng hôm đó, cả thị trấn còn nghe ông đọc bản tin. Chưa đầy hai tiếng sau, người ta vớt ông dưới hồ lên.
+>
+> Căn phòng ông ngồi đọc chỉ có hai chiếc chìa khóa. Một chiếc của ông.
+>
+> Chiếc còn lại nằm trong túi cha tôi.
 
 ## Ông Lâm, 66 tuổi, cha của Hạ
 
