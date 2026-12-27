@@ -8,7 +8,7 @@ Lời văn tập 1 của "Bản tin năm giờ", tên tập "Sát nhân". Ngư�
 
 - 3 chương theo dàn ý tập 1 trong [outline.md](../five-am-bulletin/outline.md).
 - Giới thiệu Hạ, ông Lâm, bà Sáu, Nghĩa, bác sĩ Khải, Quân.
-- Cài manh mối M1 tới M7 trong [clues.md](../five-am-bulletin/clues.md).
+- Cài manh mối M1 tới M7 và M22 trong [clues.md](../five-am-bulletin/clues.md).
 
 ### Out of scope
 
@@ -17,9 +17,9 @@ Lời văn tập 1 của "Bản tin năm giờ", tên tập "Sát nhân". Ngư�
 
 ### Acceptance criteria
 
-- [x] Khi đếm bằng `wc -w five-am-bulletin/episodes/01.md`, thì ra từ 4.000 đến 5.500.
+- [x] Khi đếm bằng `wc -w five-am-bulletin/episodes/01.md`, thì ra từ 5.000 đến 6.500.
 - [x] Khi đọc 30 giây đầu, thì rõ cha Hạ bị cáo buộc giết người, và Hạ hỏi mà cha không trả lời.
-- [x] Khi dò M1 tới M7, thì manh mối nào cũng có trong lời văn, ở đúng chương ghi trong bảng.
+- [x] Khi dò M1 tới M7 và M22, thì manh mối nào cũng có trong lời văn, ở đúng chương ghi trong bảng.
 - [x] Khi đọc cuối mỗi chương, thì có bước ngoặt. Cuối chương 3 là nút thắt lớn.
 - [x] Khi đọc cả tập, thì không có từ địa phương, và Hạ không giấu người nghe điều cô đã biết.
 

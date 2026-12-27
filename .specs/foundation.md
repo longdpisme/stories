@@ -30,7 +30,7 @@ Nơi An và AI cùng viết truyện qua hỏi đáp. Một repo, nhiều truy�
 
 ### Open questions
 
-- Độ dài mỗi tập: tạm tính 4.000 đến 5.500 tiếng. Đây là ước lượng. Chỉnh sau khi đọc thử tập 1.
+- Độ dài mỗi tập: 5.000 đến 6.500 tiếng. Đo từ một phút giọng AI đọc mở đầu tập 1: khoảng 190 tiếng mỗi phút. Đổi giọng đọc hoặc tốc độ thì đo lại.
 
 ## Solution
 

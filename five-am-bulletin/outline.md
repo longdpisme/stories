@@ -1,13 +1,13 @@
 # Dàn ý
 
-10 tập, 28 chương. Mỗi tập 4.000 đến 5.500 tiếng. Hạ kể, xưng "tôi". Mã `M1`, `M2`... là manh mối trong [clues.md](clues.md): "hiện" là lần đầu người nghe gặp, "giải" là lúc hiểu nghĩa.
+10 tập, 28 chương. Mỗi tập 5.000 đến 6.500 tiếng. Hạ kể, xưng "tôi". Mã `M1`, `M2`... là manh mối trong [clues.md](clues.md): "hiện" là lần đầu người nghe gặp, "giải" là lúc hiểu nghĩa.
 
 ## Tập 1: Sát nhân
 
 Ngày 2. **Câu mở:** "'Người ta bảo cha giết người.' Đó là câu đầu tiên cha nói với tôi sau bốn năm."
 
-- **1.1** Cuộc gọi đứt giữa tiếng đập cửa. Hạ gọi lại không được. Trong lịch sử cuộc gọi có một số lạ gọi hai lần tuần trước mà cô không nghe (hiện M1). Trên xe, cô xem người ta phát trực tiếp cảnh hắt sơn vào nhà mình. Cắt thẳng tới cổng nhà lúc rạng sáng: hai chữ "SÁT NHÂN" sơn đỏ, cha vừa được công an cho về, đang lặng lẽ cạo. Một hòn đá bay sát đầu cô.
-- **1.2** Đám tang ông Thuần. Nghĩa giật nén hương khỏi tay Hạ trước mặt cả thị trấn. Bà Sáu kéo cô ra, kể: sáng đó mưa như trút mà ông đọc rõ từng chữ (hiện M2), lại còn báo trời quang (hiện M3). Bà nhại tiếng gió ở hàm răng giả của ông (hiện M4). Hạ nhớ hồi nhỏ ngồi trong phòng phát thanh, mái tôn, mưa là không nghe được gì.
+- **1.1** Cuộc gọi đứt giữa tiếng đập cửa. Hạ gọi lại không được. Trong lịch sử cuộc gọi có một số lạ gọi hai lần tuần trước mà cô không nghe (hiện M1). Trên xe, cô xem người ta phát trực tiếp cảnh hắt sơn vào nhà mình. Cắt thẳng tới cổng nhà lúc rạng sáng: hai chữ "SÁT NHÂN" sơn đỏ, cha vừa được công an cho về, đang lặng lẽ cạo. Cha nói hai mươi năm nay ông Thuần cứ như sợ mình (hiện M22). Một hòn đá bay sát đầu cô.
+- **1.2** Đám tang ông Thuần. Nghĩa giật hương khỏi tay Hạ trước mặt cả thị trấn. Bà Sáu kéo cô ra, kể: sáng đó mưa như trút mà ông đọc rõ từng chữ (hiện M2), lại còn báo trời quang (hiện M3). Bà nhại tiếng gió ở hàm răng giả của ông (hiện M4). Hạ nhớ hồi nhỏ ngồi trong phòng phát thanh, mái tôn, mưa là không nghe được gì.
 - **1.3** Bác sĩ Khải đón Hạ, bảo mọi chuyện rồi sẽ "đâu vào đó" (hiện M5). Quân nói cha cô giữ chìa khóa và lắp bộ hẹn giờ (hiện M6). Về nhà, cha bảo đêm đó ngủ. Hạ thấy đôi ủng sau cửa đầy bùn hồ, mái chèo dính bèo còn xanh (hiện M7). Cô định báo Quân, rồi không báo.
 
 **Nút thắt:** "Một người ngủ cả đêm thì không cần chèo thuyền." Cha bắt gặp cô cầm mái chèo: "Cất nó vào chỗ cũ đi con."
@@ -76,7 +76,7 @@ Ngày 10. **Câu mở:** "Suốt hai mươi năm tôi ghét mẹ vì đã bỏ �
 
 - **8.1** Kho băng bị lục. Nghĩa thề không phải mình. Hạ nghĩ: có người đang tìm một cuộn băng ông Thuần giấu. Người đọc loa kỹ tính thì giấu băng ở đâu?
 - **8.2** Ở đúng ngày của nó. Hộp "Bản tin 23/8" của năm phố cũ chìm chứa một cuộn băng mới hơn cái hộp. Băng ẩm, Hạ phải sấy và nối tay.
-- **8.3** Giọng ông Thuần, có tiếng gió ở chữ "s". Ông thú nhận đã đọc "bà con đã sơ tán hết" khi còn một người ở trong đó: cô Miên. Ông chờ một người tự nói ra trước ngày 23. Ông không nêu tên (hiện M20).
+- **8.3** Giọng ông Thuần, có tiếng gió ở chữ "s". Ông thú nhận đã đọc "bà con đã sơ tán hết" khi còn một người ở trong đó: cô Miên. Ông chờ một người tự nói ra trước ngày 23. Ông không nêu tên (hiện M20). Hạ hiểu vì sao ông tránh mặt cha cô suốt hai mươi năm (giải M22).
 
 **Nút thắt:** "Người đã ký tên vẫn sống giữa chúng ta."
 
