@@ -6,18 +6,18 @@
 
 Ngày 2. **Câu mở:** "'Người ta bảo cha giết người.' Đó là câu đầu tiên cha nói với tôi sau bốn năm."
 
-- **1.1** Cuộc gọi đứt giữa tiếng đập cửa. Hạ gọi lại không được. Trong lịch sử cuộc gọi có một số lạ gọi hai lần tuần trước mà cô không nghe (hiện M1). Cắt thẳng tới cổng nhà lúc rạng sáng: hai chữ "SÁT NHÂN" sơn đỏ, cha vừa được công an cho về, đang lặng lẽ cạo. Một hòn đá bay qua đầu cô.
-- **1.2** Đám tang ông Thuần. Nghĩa giật nén nhang khỏi tay Hạ trước mặt cả thị trấn. Bà Sáu kéo cô ra, kể: sáng đó mưa như trút mà ông đọc rõ từng chữ (hiện M2), lại còn báo trời quang (hiện M3). Bà nhại tiếng gió ở hàm răng giả của ông (hiện M4). Hạ nhớ hồi nhỏ ngồi trong phòng phát thanh, mái tôn, mưa là không nghe được gì.
-- **1.3** Bác sĩ Khải đón Hạ, bảo mọi chuyện rồi sẽ "đâu vào đó" (hiện M5). Quân nói cha cô giữ chìa khóa và lắp bộ hẹn giờ (hiện M6). Về nhà, cha bảo đêm đó ngủ. Hạ thấy đôi ủng sau cửa đầy bùn hồ, mái chèo dính bèo còn xanh (hiện M7).
+- **1.1** Cuộc gọi đứt giữa tiếng đập cửa. Hạ gọi lại không được. Trong lịch sử cuộc gọi có một số lạ gọi hai lần tuần trước mà cô không nghe (hiện M1). Trên xe, cô xem người ta phát trực tiếp cảnh hắt sơn vào nhà mình. Cắt thẳng tới cổng nhà lúc rạng sáng: hai chữ "SÁT NHÂN" sơn đỏ, cha vừa được công an cho về, đang lặng lẽ cạo. Một hòn đá bay sát đầu cô.
+- **1.2** Đám tang ông Thuần. Nghĩa giật nén hương khỏi tay Hạ trước mặt cả thị trấn. Bà Sáu kéo cô ra, kể: sáng đó mưa như trút mà ông đọc rõ từng chữ (hiện M2), lại còn báo trời quang (hiện M3). Bà nhại tiếng gió ở hàm răng giả của ông (hiện M4). Hạ nhớ hồi nhỏ ngồi trong phòng phát thanh, mái tôn, mưa là không nghe được gì.
+- **1.3** Bác sĩ Khải đón Hạ, bảo mọi chuyện rồi sẽ "đâu vào đó" (hiện M5). Quân nói cha cô giữ chìa khóa và lắp bộ hẹn giờ (hiện M6). Về nhà, cha bảo đêm đó ngủ. Hạ thấy đôi ủng sau cửa đầy bùn hồ, mái chèo dính bèo còn xanh (hiện M7). Cô định báo Quân, rồi không báo.
 
-**Nút thắt:** cha nói dối. "Một người ngủ cả đêm thì không cần chèo thuyền."
+**Nút thắt:** "Một người ngủ cả đêm thì không cần chèo thuyền." Cha bắt gặp cô cầm mái chèo: "Cất nó vào chỗ cũ đi con."
 
 ## Tập 2: Căn phòng mái tôn
 
 Ngày 3. **Câu mở:** "Người ta vớt ông Thuần lên, ví còn, đồng hồ còn. Chỉ thiếu đúng một thứ, và cả thị trấn nhìn sang cha tôi."
 
 - **2.1** Ông Bảy Lưới kể lúc thấy xác: ví còn, đồng hồ còn, chùm chìa khóa thì không (hiện M8). Công an cho là rơi xuống hồ.
-- **2.2** Cô Thắm mở phòng phát thanh cho Hạ. Cô kể sáng đó hai người vào đầu tiên là cô và bác sĩ Khải, ông đi tìm thuốc huyết áp (hiện M9). Khải kể mình nhận ca từ 4 giờ rưỡi, khám một đứa bé sốt, cả trạm đều biết (hiện M10). Hạ thấy biết ơn vì ông lo cho cha mình.
+- **2.2** Công an gỡ niêm phong, cô Thắm mở phòng phát thanh cho Hạ. Cô kể sáng đó hai người vào đầu tiên là cô và bác sĩ Khải, ông đi tìm thuốc huyết áp (hiện M9). Khải kể mình nhận ca từ 4 giờ rưỡi, khám một đứa bé sốt, cả trạm đều biết (hiện M10). Hạ thấy biết ơn vì ông lo cho cha mình.
 - **2.3** Nghĩa cho Hạ vào kho băng, sáu ô trống mà anh bảo không biết. Cô Thắm càu nhàu: bản tin cuối còn gọi "khu phố Ba", tên đó bỏ từ năm ngoái (hiện M11).
 
 **Nút thắt:** ông Thuần kỹ tính cả đời, sao lại đọc tên một khu phố không còn?
@@ -68,7 +68,7 @@ Ngày 8 và 9. **Câu mở:** "Sáng nay cha tôi cạo râu, mặc áo sạch, 
 - **7.2** Hạ tìm ông Vinh. Ông đưa camera khách sạn: 21:40 về, ở tới sáng. 22:15 bà Sáu còn thấy ông Thuần khép cửa (giải M12). Để chuộc lỗi, ông đưa Hạ tập giấy đất đai, có bản sao giấy sơ tán năm xưa. Cô nhét vào túi, chưa xem.
 - **7.3** Nghĩa được gọi lên nhận kết quả: trong máu chú có thuốc ngủ (hiện M19). Khải an ủi Nghĩa, bảo chính ông kê thuốc cho chú vì chú mất ngủ. Hạ hỏi Khải về mẹ. Ông nói chính mắt thấy bà lên xe đi.
 
-**Nút thắt:** Hạ hỏi bà Sáu về chuyến xe đó. Bà Sáu nói: "Bữa đó nước ngập đường rồi, làm gì còn chuyến xe nào." Có thể mẹ chưa từng rời phố cũ.
+**Nút thắt:** Hạ hỏi bà Sáu về chuyến xe đó. Bà Sáu nói: "Hôm đó nước ngập đường rồi, làm gì còn chuyến xe nào." Có thể mẹ chưa từng rời phố cũ.
 
 ## Tập 8: Cuộn băng ngày 23
 

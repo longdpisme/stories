@@ -8,7 +8,7 @@ Truyện viết cùng AI, từng tập một, qua hỏi đáp. Bản chữ viế
 
 | Truyện | Thể loại | Đang ở đâu | Việc tiếp theo |
 | --- | --- | --- | --- |
-| [Bản tin năm giờ](five-am-bulletin/) | Trinh thám, 10 tập | Xong hồ sơ và dàn ý. Chưa viết tập nào | Viết tập 1 |
+| [Bản tin năm giờ](five-am-bulletin/) | Trinh thám, 10 tập | Xong [tập 1](five-am-bulletin/episodes/01.md) trên 10 tập | Viết tập 2 |
 
 Mỗi PR viết xong một tập thì sửa dòng của truyện đó trong bảng.
 

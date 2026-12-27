@@ -49,6 +49,7 @@ Hạ tự kể, xưng "tôi", như truyện audio trên TikTok:
 - Mỗi chương kết bằng một bước ngoặt nhỏ. Tập kết bằng nút thắt lớn.
 - Câu mở không lộ điều Hạ chưa biết ở tập trước.
 - Câu ngắn, giọng nói chuyện, nghe một lần là hiểu.
+- Tiếng phổ thông, cả lời kể lẫn lời thoại. Không dùng từ địa phương.
 - Lời thoại nhiều. Nghe là biết ai đang nói, không cần nhìn chữ.
 - "Tôi" chỉ kể điều mình thấy, nghe, nghĩ lúc đó. Việc xảy ra khi Hạ vắng mặt: qua lời người khác hoặc suy luận.
 - "Tôi" không giấu người nghe manh mối nào. Ngoại lệ duy nhất: cuối tập 9 Hạ biết hung thủ, tên để sang tập 10.
