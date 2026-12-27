@@ -35,7 +35,17 @@ Phần này lộ toàn bộ lời giải.
 
 ### Approach
 
-Tên tạm: **Bản tin năm giờ**. Thư mục `five-am-bulletin/`. Kể ngôi thứ ba, chỉ biết những gì Hạ biết. Truyện kéo dài 12 ngày, kết đúng ngày kỷ niệm 20 năm phố cũ chìm.
+Tên tạm: **Bản tin năm giờ**. Thư mục `five-am-bulletin/`. Truyện kéo dài 12 ngày, kết đúng ngày kỷ niệm 20 năm phố cũ chìm.
+
+#### Narration
+
+Hạ tự kể, xưng "tôi", như truyện audio trên TikTok:
+
+- Mở mỗi tập bằng một câu gây tò mò, vào chuyện ngay. Không tả cảnh dài ở đầu.
+- Câu ngắn, giọng nói chuyện, nghe một lần là hiểu.
+- Lời thoại nhiều. Nghe là biết ai đang nói, không cần nhìn chữ.
+- "Tôi" chỉ kể điều mình thấy, nghe, nghĩ lúc đó. Việc xảy ra khi Hạ vắng mặt: qua lời người khác hoặc suy luận.
+- "Tôi" không giấu người nghe manh mối nào. Ngoại lệ duy nhất: cuối tập 9 Hạ biết hung thủ, tên để sang tập 10.
 
 #### Characters
 
@@ -110,6 +120,7 @@ Pháp y chỉ nói được là chết từ nửa đêm tới sáng. Chính bả
 
 ### Decisions
 
+- **Ngôi thứ nhất, Hạ kể.** Why: An chọn, gần gũi như truyện audio trên TikTok, một giọng đọc là đủ. Rejected: ngôi thứ ba, vì xa người nghe hơn.
 - **Hung thủ dùng giọng thu sẵn làm chứng cứ ngoại phạm.** Why: manh mối nằm trong âm thanh, hợp audio và nghề của Hạ. Rejected: mật thất, vì cần sơ đồ, khó theo khi nghe.
 - **Người kẹt lại là mẹ Hạ.** Why: vụ án và chuyện nhà thành một, Hạ có lý do đi tới cùng. Rejected: một người lạ, vì hồi kết nhẹ đi.
 - **Băng thú nhận không nêu tên hung thủ.** Why: Hạ và người đọc phải tự suy ra. Rejected: nêu tên, vì phá luật đánh đố công bằng.
