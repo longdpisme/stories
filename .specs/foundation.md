@@ -24,9 +24,9 @@ Nơi An và AI cùng viết truyện qua hỏi đáp. Một repo, nhiều truy�
 
 ### Acceptance criteria
 
-- [ ] Khi thêm truyện mới, thì không phải sửa hay chuyển file của truyện cũ.
-- [ ] Khi một phiên AI mới chỉ đọc repo, thì nó nói đúng truyện nào đang ở tập mấy và việc tiếp theo là gì.
-- [ ] Khi cần chuyển thể một tập, thì ngoại hình nhân vật, bối cảnh và diễn biến đều tìm được trong thư mục của truyện đó.
+- [x] Khi thêm truyện mới, thì không phải sửa hay chuyển file của truyện cũ.
+- [x] Khi một phiên AI mới chỉ đọc repo, thì nó nói đúng truyện nào đang ở tập mấy và việc tiếp theo là gì.
+- [x] Khi cần chuyển thể một tập, thì ngoại hình nhân vật, bối cảnh và diễn biến đều tìm được trong thư mục của truyện đó.
 
 ### Open questions
 

@@ -23,11 +23,11 @@ Hồ sơ và dàn ý cho tiểu thuyết trinh thám đầu tiên. Chốt lời 
 
 ### Acceptance criteria
 
-- [ ] Khi đọc dàn ý tới hết tập 9, thì mọi manh mối cần để suy ra hung thủ đã xuất hiện.
-- [ ] Khi dò từng dòng trong bảng manh mối, thì manh mối nào cũng có tập xuất hiện và tập giải.
-- [ ] Khi so dòng thời gian thật với lời khai của từng nhân vật, thì chỗ lệch nào cũng có lý do ghi sẵn.
-- [ ] Khi xem dàn ý một tập bất kỳ, thì tập đó có 2 đến 3 chương, và tập 1 đến 9 kết bằng một nút thắt.
-- [ ] Khi đọc phần người phá án, thì lý do riêng và cách người đó có được thông tin mà không cần quyền công an đều rõ.
+- [x] Khi đọc dàn ý tới hết tập 9, thì mọi manh mối cần để suy ra hung thủ đã xuất hiện.
+- [x] Khi dò từng dòng trong bảng manh mối, thì manh mối nào cũng có tập xuất hiện và tập giải.
+- [x] Khi so dòng thời gian thật với lời khai của từng nhân vật, thì chỗ lệch nào cũng có lý do ghi sẵn.
+- [x] Khi xem dàn ý một tập bất kỳ, thì tập đó có 2 đến 3 chương, và tập 1 đến 9 kết bằng một nút thắt.
+- [x] Khi đọc phần người phá án, thì lý do riêng và cách người đó có được thông tin mà không cần quyền công an đều rõ.
 
 ## Solution
 
@@ -70,14 +70,14 @@ Hạ tự kể, xưng "tôi", như truyện audio trên TikTok:
 | 21:00 | Vinh gặp ông Thuần, cãi nhau, ra về |
 | 23:00 | Khải mời ông Thuần uống trà có thuốc ngủ ở bến thuyền, rồi đẩy xuống hồ |
 | 23:40 | Khải dùng chìa khóa của ông Thuần, đặt băng giả vào máy có sẵn bộ hẹn giờ, khóa cửa |
-| 23:00 đến 01:00 | Ông Lâm chèo thuyền ngoài hồ, một mình |
+| 22:30 đến 01:00 | Ông Lâm chèo thuyền ngoài hồ, một mình |
 | 02:00 | Mưa lớn. Khải không lường trước |
 | 04:30 đến 06:45 | Khải khám bệnh ở trạm, nhiều người thấy |
 | 05:00 | Loa phát bản tin giả |
 | 06:40 | Người đánh cá thấy xác |
 | 07:15 | Khải theo cán bộ vào phòng phát thanh, lấy cớ tìm thuốc của ông Thuần, đổi lại băng |
 
-Pháp y chỉ nói được là chết từ nửa đêm tới sáng. Chính bản tin 5 giờ làm mọi người tin ông còn sống sau 5 giờ.
+Pháp y chỉ nói được là chết từ 22 giờ tới 6 giờ sáng. Chính bản tin 5 giờ làm mọi người tin ông còn sống sau 5 giờ.
 
 #### Clues
 

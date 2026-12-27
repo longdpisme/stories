@@ -1,0 +1,89 @@
+# Nhân vật
+
+Tuổi tính ở hiện tại. Lộ bí mật từng người, xem thêm [truth.md](truth.md).
+
+## Hạ, 34 tuổi, người kể chuyện
+
+- **Ngoại hình:** gầy, tóc ngắn ngang tai, mắt hay nheo khi lắng nghe. Áo sơ mi rộng, tai nghe lớn luôn đeo ở cổ. Sẹo nhỏ ở ngón trỏ trái do dao cắt băng.
+- **Tính cách:** kiên nhẫn với âm thanh, nóng nảy với người. Hay pha trò khi sợ.
+- **Hoàn cảnh:** phục chế băng ghi âm ở thành phố. Rời nhà năm 19 tuổi. Mẹ mất tích năm Hạ 14 tuổi, cô tin mẹ bỏ mình.
+- **Lý do phá án:** cha là nghi phạm số một. Cô nghe ra điều công an chưa nghe ra.
+- **Lấy thông tin bằng cách nào:** đồ đạc của cha, kho băng của ông Thuần do Nghĩa cho vào, lời người trong thị trấn, nghề nghe băng. Cô đưa chứng cứ cho Quân, không xem được hồ sơ.
+- **Điều giấu:** từng nghi cha. Cô kể thật với người nghe, nhưng giấu Quân và cha.
+- **Thay đổi:** từ giận người đã bỏ mình, tới hiểu rằng không ai bỏ mình cả.
+- **Giọng nói:** nhanh, câu ngắn, hay ví mọi thứ với âm thanh.
+
+### Mẫu giọng kể
+
+> Cha tôi gọi cho tôi đúng ba lần trong mười lăm năm. Lần thứ nhất, báo bà nội mất. Lần thứ hai, bấm nhầm. Lần thứ ba, ông nói: "Người ta bảo cha giết người."
+>
+> Tôi hỏi: "Rồi cha có giết không?"
+>
+> Đầu dây bên kia im. Nghề của tôi là nghe băng cũ, nên tôi biết có nhiều kiểu im lắm. Có kiểu im vì hết băng. Có kiểu im vì ai đó đã cắt mất một đoạn.
+>
+> Cha tôi im kiểu thứ hai.
+>
+> Tôi tắt máy, xếp hai bộ quần áo, và mua vé xe về cái nơi tôi đã thề không bao giờ quay lại.
+
+## Ông Lâm, 66 tuổi, cha của Hạ
+
+- **Ngoại hình:** cao, lưng còng, da sạm. Tay chai, thiếu nửa ngón út phải. Luôn mặc áo thợ điện bạc màu.
+- **Tính cách:** lầm lì, làm nhiều nói ít. Thà bị nghi còn hơn phải giải thích.
+- **Vai trò:** thợ điện của thị trấn, giữ chiếc chìa khóa thứ hai của phòng phát thanh, lắp bộ hẹn giờ.
+- **Điều giấu:** mỗi tháng một đêm chèo thuyền ra chỗ nhà cũ. Ông ngờ vợ còn ở dưới đó, chưa dám nói ra.
+- **Giọng nói:** cụt lủn, xưng "cha". Khi né tránh thì nói sang chuyện điện đóm.
+
+## Bà Miên, mất năm 38 tuổi, mẹ của Hạ
+
+- **Ngoại hình:** nhỏ nhắn, tóc tết một bím, áo y tá trắng, đôi dép quai xanh.
+- **Tính cách:** nhanh nhẹn, cứng đầu, không bỏ ai lại phía sau.
+- **Vai trò:** y tá trạm y tế, người kẹt lại trong phố cũ. Cả thị trấn tin bà bỏ chồng con.
+- **Giọng nói:** hay hát nhỏ khi làm việc. Chỉ xuất hiện trong ký ức.
+
+## Ông Thuần, 68 tuổi, nạn nhân
+
+- **Ngoại hình:** mảnh khảnh, tóc bạc chải ngược, áo sơ mi cài kín cổ. Hàm răng giả trắng quá mức so với tuổi.
+- **Tính cách:** đúng giờ, kỹ tính, cô độc. Hai mươi năm không ngủ ngon.
+- **Vai trò:** đọc loa phát thanh hơn ba mươi năm. Hồi nhỏ Hạ hay ngồi nghe ông đọc.
+- **Điều giấu:** biết bà Miên kẹt lại mà không nói.
+- **Giọng nói:** trầm, tròn chữ. Từ khi lắp răng giả năm ngoái, chữ "s" và "x" có tiếng gió. Luôn mở đầu: "Đây là đài truyền thanh Bến Sương."
+
+## Bác sĩ Khải, 62 tuổi, hung thủ
+
+- **Ngoại hình:** đầy đặn, tóc muối tiêu, kính gọng tròn, bàn tay mềm và sạch. Đi đâu cũng mang bình trà inox.
+- **Tính cách:** ân cần, nhớ tên từng đứa trẻ. Tin rằng hai mươi năm chữa bệnh đã trả xong một lần sai.
+- **Vai trò:** trưởng trạm y tế, đã tới tuổi nghỉ nhưng thị trấn giữ lại. Tự thu và dựng mục "Sức khỏe mỗi tuần" cho loa.
+- **Điều giấu:** ký giấy sơ tán khi biết bà Miên chưa ra, viết thư giả, giết ông Thuần.
+- **Giọng nói:** chậm, ấm, gọi Hạ là "con". Câu cửa miệng: "đâu vào đó". Phải nói câu này ở nhiều tập, tự nhiên, không nhấn.
+- **Lưu ý khi viết:** ông thương Hạ thật. Không cài vẻ gian xảo.
+
+## Trung úy Quân, 35 tuổi
+
+- **Ngoại hình:** vai rộng, tóc cắt sát, mắt thâm vì thiếu ngủ. Áo mưa công an lúc nào cũng vắt sau xe.
+- **Tính cách:** ngay thẳng, dè dặt, khó xử giữa bạn cũ và công việc.
+- **Vai trò:** công an địa phương, giúp đội điều tra của tỉnh. Bạn học của Hạ.
+- **Giới hạn:** nhận chứng cứ, không kể hồ sơ. Không nói được thì bảo thẳng: "Cái đó tôi không nói được."
+- **Giọng nói:** điềm đạm, xưng "tôi", gọi "bà" khi đùa kiểu bạn cũ.
+
+## Ông Vinh, 50 tuổi
+
+- **Ngoại hình:** bụng phệ, đồng hồ vàng, giày da dính bùn.
+- **Tính cách:** ồn ào, nóng, sợ mất tiền hơn sợ mất mặt.
+- **Vai trò:** chủ dự án du lịch lòng hồ, muốn lấy đất phòng phát thanh.
+- **Điều giấu:** tối án mạng có gặp và cãi nhau với ông Thuần.
+- **Giọng nói:** to, hay cười trước khi nói, gọi ai cũng là "em".
+
+## Nghĩa, 28 tuổi
+
+- **Ngoại hình:** gầy nhẳng, áo khoác giao hàng, móng tay cắn cụt.
+- **Tính cách:** hiền, yếu đuối, thương chú mà hay nói dối chú.
+- **Vai trò:** cháu và người thân duy nhất của ông Thuần, giữ kho băng sau khi ông mất.
+- **Điều giấu:** bán băng cũ để trả nợ.
+- **Giọng nói:** lí nhí, hay bỏ lửng câu.
+
+## Vai phụ
+
+- **Bà Sáu, 59 tuổi:** bán xôi đối diện phòng phát thanh. Tròn trịa, nón lá, tạp dề hoa. Nói liến thoắng. Có con gái làm xa, sáng nào cũng gửi tin nhắn thoại.
+- **Cô Thắm, 31 tuổi:** cán bộ văn hóa, quản lý phòng phát thanh trên giấy tờ. Kính cận, cặp hồ sơ. Nói chuẩn từng tên gọi hành chính. Về thị trấn sáu năm.
+- **Ông Bảy Lưới, 70 tuổi:** đánh cá, thấy xác. Móm, đen nhẻm, nói chậm.
+- **Ông Hòa:** chủ tịch xã ngày sơ tán, đã mất tám năm. Chỉ được nhắc tên.
