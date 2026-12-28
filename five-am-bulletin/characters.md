@@ -86,4 +86,5 @@ Mở đầu tập 1:
 
 - **Bà Sáu, 59 tuổi:** bán xôi đối diện phòng phát thanh. Tròn trịa, nón lá, tạp dề hoa. Nói liến thoắng. Có con gái làm xa, sáng nào cũng gửi tin nhắn thoại.
 - **Cô Thắm, 31 tuổi:** cán bộ văn hóa, quản lý phòng phát thanh trên giấy tờ. Kính cận, cặp hồ sơ. Nói chuẩn từng tên gọi hành chính. Về thị trấn sáu năm.
+- **Ông Tám:** thợ mộc, cầm đầu đám đông vây Hạ. Sống với mẹ già 86 tuổi, bà cụ lẫn nhưng sáng nào cũng chờ nghe loa.
 - **Ông Hòa:** chủ tịch xã ngày sơ tán, đã mất tám năm. Chỉ được nhắc tên.
