@@ -122,7 +122,7 @@ Toàn quân Sóc phải qua thành Hắc Quan, nơi công chúa giữ. Thừa Uy
 
 ### 3.4 Người ký tên
 
-Công chúa viết hợp đồng cho cả thiên hạ. Nợ cũ xóa hết, đúng ngày hết hạn. Điều bảy mới: ai cai trị mà bỏ dân thì mất ngôi, và Hàn Sương là người giữ điều đó. Anh đọc từng chữ, rồi mới ký. Anh cầu hôn bằng một tờ giấy trắng: "Em viết đi. Điều nào anh cũng đọc." Cô viết điều kiện, đọc lại một lượt, tự nói: "Em đồng ý." Ngày cưới, chậu cây khô cạnh ngai đã xanh. Cô nhận mình tráo rượu độc bằng rượu thuốc (giải D4), và kể vì sao hiệp ước nào cũng có bẫy ở điều bảy: để chặn anh trai, và để chờ đúng một người biết cười (giải D2).
+Công chúa viết hợp đồng cho cả thiên hạ. Nợ cũ xóa hết, đúng ngày hết hạn. Điều bảy mới: ai cai trị mà bỏ dân thì mất ngôi, và Hàn Sương là người giữ điều đó. Anh đọc từng chữ, rồi mới ký. Anh cầu hôn bằng một tờ giấy trắng: "Em viết đi. Điều nào anh cũng đọc." Cô viết điều kiện, đọc lại một lượt, tự nói: "Em đồng ý." Ngày cưới, ai cũng có chỗ của mình. Tiểu Phúc giữ sổ cho cả thiên hạ, vẫn tính lẻ tới từng đồng. Ôn Thế Khiêm xin về quê dạy học, để lại chuỗi hạt gỗ. Huyền Dạ Liệt mất quyền cầm quân, bị giữ ở nước Sóc, gửi em gái túi gạo nhỏ thay lời chúc. Chậu cây khô cạnh ngai đã xanh. Cô nhận mình tráo rượu độc bằng rượu thuốc (giải D4), và kể vì sao hiệp ước nào cũng có bẫy ở điều bảy: để chặn anh trai, và để chờ đúng một người biết cười (giải D2).
 
 - **Hạn chót:** mặt trời lặn, nợ hết hạn, liên minh phải có người ký.
 - **Sững sờ:** ông vua vừa được cả thiên hạ tự ký điều khoản cho phép dân phế mình. Quan khách bảy nước không ai nói nên lời.
