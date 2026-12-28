@@ -46,7 +46,7 @@ Mở đầu tập 1:
 - **Ngoại hình:** nhỏ nhắn, tóc tết một bím, áo y tá trắng, đôi dép quai xanh.
 - **Tính cách:** nhanh nhẹn, cứng đầu, không bỏ ai lại phía sau.
 - **Vai trò:** y tá trạm y tế, người kẹt lại trong phố cũ. Cả thị trấn tin bà bỏ chồng con.
-- **Giọng nói:** hay hát nhỏ khi làm việc. Chỉ xuất hiện trong ký ức.
+- **Giọng nói:** nhanh, nói một hơi, hay hát nhỏ khi làm việc. Câu cửa miệng: "xong béng". Xuất hiện trong ký ức, và trong cuộn băng cũ ở 3.4.
 
 ## Ông Thuần, 68 tuổi, nạn nhân
 
@@ -62,7 +62,7 @@ Mở đầu tập 1:
 - **Tính cách:** ân cần, nhớ tên từng đứa trẻ. Tin rằng hai mươi năm chữa bệnh đã trả xong một lần sai.
 - **Vai trò:** trưởng trạm y tế, đã tới tuổi nghỉ nhưng thị trấn giữ lại. Tự thu và dựng mục "Sức khỏe mỗi tuần" cho loa.
 - **Điều giấu:** ký giấy sơ tán khi biết bà Miên chưa ra, viết thư giả, giết ông Thuần.
-- **Giọng nói:** chậm, ấm, gọi Hạ là "con". Câu cửa miệng: "đâu vào đó". Phải nói câu này ở nhiều tập, tự nhiên, không nhấn.
+- **Giọng nói:** chậm, ấm, gọi Hạ là "con". Câu cửa miệng: "đâu vào đó". Nói ở cả tập 1 và tập 2, tự nhiên, không nhấn.
 - **Lưu ý khi viết:** ông thương Hạ thật. Không cài vẻ gian xảo.
 
 ## Trung úy Quân, 35 tuổi
@@ -73,25 +73,17 @@ Mở đầu tập 1:
 - **Giới hạn:** nhận chứng cứ, không kể hồ sơ. Không nói được thì bảo thẳng: "Cái đó tôi không nói được."
 - **Giọng nói:** điềm đạm, xưng "tôi", gọi "bà" khi đùa kiểu bạn cũ.
 
-## Ông Vinh, 50 tuổi
-
-- **Ngoại hình:** bụng phệ, đồng hồ vàng, giày da dính bùn.
-- **Tính cách:** ồn ào, nóng, sợ mất tiền hơn sợ mất mặt.
-- **Vai trò:** chủ dự án du lịch lòng hồ, muốn lấy đất phòng phát thanh.
-- **Điều giấu:** tối án mạng có gặp và cãi nhau với ông Thuần.
-- **Giọng nói:** to, hay cười trước khi nói, gọi ai cũng là "em".
-
 ## Nghĩa, 28 tuổi
 
 - **Ngoại hình:** gầy nhẳng, áo khoác giao hàng, móng tay cắn cụt.
 - **Tính cách:** hiền, yếu đuối, thương chú mà hay nói dối chú.
 - **Vai trò:** cháu và người thân duy nhất của ông Thuần, giữ kho băng sau khi ông mất.
-- **Điều giấu:** bán băng cũ để trả nợ.
+- **Điều giấu:** bán băng cũ để trả nợ. Nợ vì vay tiền làm răng giả cho chú.
+- **Anh không biết:** hai mươi năm trước, bà Miên quay lại phố cũ là để tìm anh. Biết ở 2.4.
 - **Giọng nói:** lí nhí, hay bỏ lửng câu.
 
 ## Vai phụ
 
 - **Bà Sáu, 59 tuổi:** bán xôi đối diện phòng phát thanh. Tròn trịa, nón lá, tạp dề hoa. Nói liến thoắng. Có con gái làm xa, sáng nào cũng gửi tin nhắn thoại.
 - **Cô Thắm, 31 tuổi:** cán bộ văn hóa, quản lý phòng phát thanh trên giấy tờ. Kính cận, cặp hồ sơ. Nói chuẩn từng tên gọi hành chính. Về thị trấn sáu năm.
-- **Ông Bảy Lưới, 70 tuổi:** đánh cá, thấy xác. Móm, đen nhẻm, nói chậm.
 - **Ông Hòa:** chủ tịch xã ngày sơ tán, đã mất tám năm. Chỉ được nhắc tên.

@@ -2,18 +2,18 @@
 
 ## Goals
 
-Hồ sơ và dàn ý cho tiểu thuyết trinh thám đầu tiên. Chốt lời giải trước khi viết, để manh mối trong 10 tập không mâu thuẫn. Lời văn từng tập nằm ở các PR sau, mỗi tập một PR.
+Hồ sơ và dàn ý cho tiểu thuyết trinh thám đầu tiên. Chốt lời giải trước khi viết, để manh mối trong 3 tập không mâu thuẫn. Lời văn từng tập nằm ở các PR sau, mỗi tập một PR.
 
 ### In scope
 
 - Bối cảnh: một thị trấn hư cấu ở Việt Nam, thời nay.
 - Người phá án: không phải công an, bị kéo vào vụ án vì lý do riêng.
 - Kiểu truyện: đánh đố công bằng, người đọc có đủ manh mối để tự đoán. Không khí u ám, ít máu me.
-- Một vụ án lớn, 10 tập. Mỗi tập 2 đến 3 chương, 5.000 đến 6.500 tiếng, kết bằng một nút thắt.
+- Một vụ án lớn, 3 tập, tổng khoảng 90 phút audio. Mỗi tập 3 đến 4 chương, 5.000 đến 6.500 tiếng, kết bằng một nút thắt.
 - Lời giải: hung thủ, động cơ, cách gây án, dòng thời gian thật.
 - Hồ sơ nhân vật: ngoại hình, tính cách, bí mật, giọng nói.
 - Bảng manh mối: thật hay đánh lạc hướng, xuất hiện ở tập nào, giải ở tập nào.
-- Dàn ý từng chương của cả 10 tập.
+- Dàn ý từng chương của cả 3 tập.
 
 ### Out of scope
 
@@ -23,10 +23,10 @@ Hồ sơ và dàn ý cho tiểu thuyết trinh thám đầu tiên. Chốt lời 
 
 ### Acceptance criteria
 
-- [x] Khi đọc dàn ý tới hết tập 9, thì mọi manh mối cần để suy ra hung thủ đã xuất hiện.
+- [x] Khi đọc dàn ý tới tiếng gõ cửa cuối chương 3.1, thì mọi manh mối cần để suy ra hung thủ đã xuất hiện.
 - [x] Khi dò từng dòng trong bảng manh mối, thì manh mối nào cũng có tập xuất hiện và tập giải.
 - [x] Khi so dòng thời gian thật với lời khai của từng nhân vật, thì chỗ lệch nào cũng có lý do ghi sẵn.
-- [x] Khi xem dàn ý một tập bất kỳ, thì tập đó có 2 đến 3 chương, và tập 1 đến 9 kết bằng một nút thắt.
+- [x] Khi xem dàn ý một tập bất kỳ, thì tập đó có 3 đến 4 chương, và tập 1, 2 kết bằng một nút thắt.
 - [x] Khi đọc câu mở và chương đầu của một tập bất kỳ, thì có ngay nguy hiểm, xung đột hoặc câu hỏi. Không mở bằng tả cảnh hay hồi tưởng.
 - [x] Khi đọc phần người phá án, thì lý do riêng và cách người đó có được thông tin mà không cần quyền công an đều rõ.
 
@@ -36,7 +36,7 @@ Phần này lộ toàn bộ lời giải.
 
 ### Approach
 
-Tên tạm: **Bản tin năm giờ**. Thư mục `five-am-bulletin/`. Truyện kéo dài 12 ngày, kết đúng ngày kỷ niệm 20 năm phố cũ chìm.
+Tên tạm: **Bản tin năm giờ**. Thư mục `five-am-bulletin/`. Truyện kéo dài ba ngày, kết đúng ngày kỷ niệm 20 năm phố cũ chìm.
 
 #### Narration
 
@@ -52,7 +52,7 @@ Hạ tự kể, xưng "tôi", như truyện audio trên TikTok:
 - Tiếng phổ thông, cả lời kể lẫn lời thoại. Không dùng từ địa phương.
 - Lời thoại nhiều. Nghe là biết ai đang nói, không cần nhìn chữ.
 - "Tôi" chỉ kể điều mình thấy, nghe, nghĩ lúc đó. Việc xảy ra khi Hạ vắng mặt: qua lời người khác hoặc suy luận.
-- "Tôi" không giấu người nghe manh mối nào. Ngoại lệ duy nhất: cuối tập 9 Hạ biết hung thủ, tên để sang tập 10.
+- "Tôi" không giấu người nghe manh mối nào. Ngoại lệ duy nhất: cuối chương 3.1 Hạ biết hung thủ, tên để sang 3.2.
 
 #### Characters
 
@@ -64,17 +64,15 @@ Hạ tự kể, xưng "tôi", như truyện audio trên TikTok:
 | Ông Thuần, 68 | Nạn nhân, đọc loa phát thanh. Mới lắp răng giả năm ngoái, từ đó đọc chữ "s" có tiếng gió | 20 năm biết mà không nói |
 | Bác sĩ Khải, 62 | Hung thủ. Trưởng trạm y tế, ai cũng quý, giúp Hạ từ đầu | Ký giấy "đã sơ tán hết" khi biết bà Miên còn quay lại |
 | Trung úy Quân, 35 | Công an, bạn học của Hạ | Không giấu, nhưng nói rõ điều gì mình không được kể |
-| Ông Vinh, 50 | Chủ dự án du lịch, muốn lấy đất phòng phát thanh | Tối đó gặp ông Thuần để ép bán |
 | Nghĩa, 28 | Cháu ông Thuần, đang nợ | Lén bán băng cũ của chú, trong đó có băng tới tay Khải |
 
 #### Truth
 
-20 năm trước, bà Miên quay lại phố cũ tìm một đứa bé, nhờ Khải chờ mình rồi hãy ký. Đứa bé đã ra từ trước. Khải sợ trễ hạn đóng đập nên vẫn ký. Ông Thuần đọc lên loa là đã sơ tán hết, chiều đó mới biết sự thật. Khải viết thư giả nét chữ bà Miên, nói bà bỏ đi.
+20 năm trước, bà Miên quay lại phố cũ tìm một đứa bé, nhờ Khải chờ mình rồi hãy ký. Đứa bé là Nghĩa, đã ra từ trước. Khải sợ trễ hạn đóng đập nên vẫn ký. Ông Thuần đọc lên loa là đã sơ tán hết, chiều đó mới biết sự thật. Khải viết thư giả nét chữ bà Miên, nói bà bỏ đi.
 
 | Lúc | Việc thật |
 | --- | --- |
 | Một tuần trước án mạng | Ông Thuần báo Khải: ngày kỷ niệm sẽ nói hết trên loa. Khải ghép bản tin giả từ băng cũ |
-| 21:00 | Vinh gặp ông Thuần, cãi nhau, ra về |
 | 23:00 | Khải mời ông Thuần uống trà có thuốc ngủ ở bến thuyền, rồi đẩy xuống hồ |
 | 23:40 | Khải dùng chìa khóa của ông Thuần, đặt băng giả vào máy có sẵn bộ hẹn giờ, khóa cửa |
 | 22:30 đến 01:00 | Ông Lâm chèo thuyền ngoài hồ, một mình |
@@ -88,36 +86,17 @@ Pháp y chỉ nói được là chết từ 22 giờ tới 6 giờ sáng. Chính
 
 #### Clues
 
-| Manh mối | Chỉ ra | Hiện | Giải |
-| --- | --- | --- | --- |
-| Mưa lớn mà ông Thuần đọc "rõ từng chữ", không có tiếng mưa trên mái tôn | Bản tin không đọc trực tiếp | 1 | 3 |
-| Răng giả làm chữ "s" có tiếng gió, bản tin thì không | Giọng thu từ hơn một năm trước | 1 | 5 |
-| Bản tin gọi tên khu phố đã đổi từ năm ngoái | Băng cũ cắt ghép | 2 | 4 |
-| Chìa khóa của ông Thuần không có trên xác | Có người vào phòng phát thanh ban đêm | 2 | 6 |
-| Khải vào phòng phát thanh lúc 07:15 | Người đổi băng | 2 | 9 |
-| Khải thu mục sức khỏe cho loa, biết cắt ghép tiếng | Có kỹ năng | 3 | 9 |
-| Nghĩa bán băng cũ cho người giấu tên | Hung thủ có giọng ông Thuần | 5 | 9 |
-| Thư bà Miên để lại, ông Lâm còn giữ | So với chữ trên giấy sơ tán: cùng một người viết | 4 | 9 |
-| Băng thú nhận của ông Thuần, nhắc "người đã ký tên", không nêu tên | Động cơ | 8 | 9 |
-| Đánh lạc hướng: bộ hẹn giờ do ông Lâm lắp | Tưởng là ông Lâm | 1 | 6 |
-| Đánh lạc hướng: ông Vinh cãi nhau với nạn nhân | Tưởng là vì đất | 3 | 7 |
-
-"Hiện" và "Giải" là số tập. Tập 9 người đọc đủ dữ kiện. Lời giải nói ra ở tập 10. Hạ có tin nhờ nghề nghe băng, đồ của cha, băng cũ, và người trong thị trấn. Bản ghi tiếng loa sáng đó: tin nhắn thoại của bà bán xôi. Quân nhận chứng cứ, không tiết lộ hồ sơ.
+Bảng đầy đủ: [clues.md](../five-am-bulletin/clues.md). Hạ có tin nhờ nghề nghe băng, đồ của cha, băng cũ, và người trong thị trấn. Bản ghi tiếng loa sáng đó: tin nhắn thoại của bà bán xôi. Quân nhận chứng cứ, không tiết lộ hồ sơ.
 
 #### Episodes
 
+Từng chương: [outline.md](../five-am-bulletin/outline.md).
+
 | Tập | Nội dung | Nút thắt cuối tập |
 | --- | --- | --- |
-| 1 | Hạ về Bến Sương. Cha bị nghi. Ai cũng nghe ông Thuần đọc lúc 5 giờ | Cha nói dối về đêm đó |
-| 2 | Hạ vào phòng phát thanh. Khải giúp đỡ | Bản tin gọi tên một khu phố không còn |
-| 3 | Hạ có tin nhắn thoại của bà bán xôi, nghe kỹ tiếng loa | Không có tiếng mưa: lúc 5 giờ không ai đọc cả |
-| 4 | Tìm chỗ cắt ghép. Cha đưa lá thư của mẹ | Ông Thuần từng muốn nói với Hạ về mẹ cô |
-| 5 | Nghĩa thú nhận bán băng. Giọng trong bản tin là giọng trước khi lắp răng | Có người lục nhà Hạ, lấy bản ghi |
-| 6 | Tính lại giờ chết là ban đêm. Cha càng bị nghi, vì đêm đó không ai thấy ông | Cha nhận đã ở trên hồ đêm đó |
-| 7 | Ông Vinh được loại trừ. Cha kể về nhà cũ | Mẹ có thể chưa từng rời phố cũ |
-| 8 | Tìm thấy băng thú nhận ông Thuần giấu trong kho băng | "Người đã ký tên vẫn sống giữa chúng ta" |
-| 9 | Đối chiếu giấy sơ tán, lá thư, ai cần chứng cứ lúc 5 giờ | Hạ biết là ai, và người đó đang gõ cửa |
-| 10 | Hạ giải toàn bộ vụ án với Khải, Quân có mặt. 5 giờ sáng ngày kỷ niệm, Khải tự đọc sự thật lên loa | Kết: loa im, Hạ nghe tiếng mưa trên mái tôn |
+| 1. Sát nhân | Cha bị nghi giết người. Ai cũng nghe nạn nhân đọc loa lúc 5 giờ, giữa trận mưa | Lúc 5 giờ không ai đọc cả. Đêm đó, cha ở trên hồ |
+| 2. Nhà dưới nước | Băng ghép, sáu cuộn băng bị bán, vụ trộm. Cha nói thật. Băng thú nhận | "Người đã ký tên vẫn sống giữa chúng ta" |
+| 3. Bản tin năm giờ | Ba chữ ký, tiếng gõ cửa, Khải thú nhận và tự đọc sự thật lên loa | Kết: Hạ nghe mưa trên mái tôn |
 
 #### Files
 
@@ -127,6 +106,9 @@ Pháp y chỉ nói được là chết từ 22 giờ tới 6 giờ sáng. Chính
 
 ### Decisions
 
+- **3 tập thay vì 10.** Why: An tìm hiểu lại, truyện audio chỉ cần 3 tập. Rejected: giữ 10 tập, vì quá dài.
+- **Bỏ ông Vinh, thiếu tá Hưng, ông Bảy Lưới.** Why: 90 phút chỉ đủ cho ít người, người nghe phải nhớ được ai là ai. Rejected: giữ ông Vinh làm nghi phạm phụ, vì đã có ông Lâm và Quân.
+- **Dồn truyện vào ba ngày.** Why: gấp hơn, đêm cuối nối thẳng tới 5 giờ sáng ngày 23. Rejected: giữ 12 ngày, vì phải lược quá nhiều ngày trống.
 - **Ngôi thứ nhất, Hạ kể.** Why: An chọn, gần gũi như truyện audio trên TikTok, một giọng đọc là đủ. Rejected: ngôi thứ ba, vì xa người nghe hơn.
 - **Hung thủ dùng giọng thu sẵn làm chứng cứ ngoại phạm.** Why: manh mối nằm trong âm thanh, hợp audio và nghề của Hạ. Rejected: mật thất, vì cần sơ đồ, khó theo khi nghe.
 - **Người kẹt lại là mẹ Hạ.** Why: vụ án và chuyện nhà thành một, Hạ có lý do đi tới cùng. Rejected: một người lạ, vì hồi kết nhẹ đi.

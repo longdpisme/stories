@@ -13,6 +13,7 @@ Thị trấn hư cấu ven hồ thủy điện, vùng đồi, không nêu tỉnh
 
 - Nhà cấp bốn trên đỉnh dốc, một phòng, **mái tôn**, không trần cách âm. Mưa là nghe như rang ngô.
 - Bàn đọc, micro cổ ngỗng, máy phát ra loa, máy băng cassette. Kho băng ở phòng sau, xếp theo ngày.
+- Chân micro dán mảnh giấy ông Thuần viết: "BẾN MỚI. KHÔNG PHẢI KHU PHỐ BA."
 - Bộ hẹn giờ do ông Lâm lắp: một đường bật máy phát lúc 04:55, một đường cho máy băng, thường để tắt.
 - Hai chìa khóa: ông Thuần một chiếc, ông Lâm một chiếc.
 - Bản tin 5 giờ sáng, đọc trực tiếp, chừng mười hai phút. Ông Thuần tới từ 04:45.
@@ -22,25 +23,16 @@ Thị trấn hư cấu ven hồ thủy điện, vùng đồi, không nêu tỉnh
 
 - **Nhà ông Lâm:** cuối dốc, sau nhà có lối ra hồ và một con thuyền gỗ.
 - **Trạm y tế:** giữa thị trấn, sáng đèn cả đêm. Một góc phòng Khải là bàn thu âm.
-- **Khách sạn của ông Vinh:** mới xây, vắng khách, nhiều camera.
 
 ## Lịch truyện
 
-Đêm án mạng: rạng sáng ngày 1. Kỷ niệm phố cũ chìm: ngày 12.
-
-| Ngày | Ngày tháng | Tập |
-| --- | --- | --- |
-| 1 | Thứ Ba, 12/8 | Thấy xác. Tối, ông Lâm gọi Hạ |
-| 2 | Thứ Tư, 13/8 | 1 |
-| 3 | Thứ Năm, 14/8 | 2 |
-| 4 | Thứ Sáu, 15/8 | 3 |
-| 5 | Thứ Bảy, 16/8 | 4 |
-| 6 | Chủ Nhật, 17/8 | 5 |
-| 7 | Thứ Hai, 18/8 | 6 |
-| 8, 9 | Thứ Ba 19/8, thứ Tư 20/8 | 7 |
-| 10 | Thứ Năm, 21/8 | 8 |
-| 11 | Thứ Sáu, 22/8 | 9 |
-| 12 | Thứ Bảy, 23/8 | 10 |
+| Ngày | Việc |
+| --- | --- |
+| Đêm thứ Ba 19/8 | Án mạng |
+| Thứ Tư 20/8 | Bản tin giả, thấy xác. Tối, ông Lâm gọi Hạ |
+| Thứ Năm 21/8 | Tập 1 |
+| Thứ Sáu 22/8 | Tập 2 |
+| Đêm 22 sang thứ Bảy 23/8 | Tập 3. Tròn 20 năm phố cũ chìm |
 
 ## Không khí
 
