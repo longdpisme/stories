@@ -11,7 +11,7 @@ Truyện viết cùng AI, từng tập một, qua hỏi đáp. Bản chữ viế
 | [Bản tin năm giờ](five-am-bulletin/) | Trinh thám, 3 tập | Đủ 3 tập: [01.md](five-am-bulletin/episodes/01.md), [02.md](five-am-bulletin/episodes/02.md), [03.md](five-am-bulletin/episodes/03.md) | Chuyển thể audio |
 | [Thâu tóm thiên hạ](realm-takeover/) | Tổng tài xuyên không, 3 tập | Đủ 3 tập: [01.md](realm-takeover/episodes/01.md), [02.md](realm-takeover/episodes/02.md), [03.md](realm-takeover/episodes/03.md) | Chuyển thể audio |
 
-Mỗi PR viết xong một tập thì sửa dòng của truyện đó trong bảng.
+PR nào viết xong một hay nhiều tập thì sửa dòng của truyện đó trong bảng.
 
 ## Trong thư mục một truyện
 
