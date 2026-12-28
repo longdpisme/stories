@@ -33,6 +33,7 @@ Hồ sơ và dàn ý cho truyện thứ hai, thể loại tổng tài xuyên kh�
 - [ ] Khi xem dàn ý một tập bất kỳ, thì tập đó có 3 đến 4 chương, chương nào cũng kết bằng một bước ngoặt. Tập 1, 2 kết bằng một nút thắt lớn.
 - [ ] Khi đọc hết dàn ý, thì thiên hạ đã thống nhất, công chúa tự nói lời đồng ý, và có cảnh cưới.
 - [ ] Khi dò từng nước được thu phục, thì có ghi cách làm, cái giá phải trả, và vì sao người thời đó làm được.
+- [ ] Khi xem dàn ý một chương bất kỳ, thì có ghi cảnh tổng tài khiến người khác sững sờ, và cảm nghĩ của anh lúc đó.
 - [ ] Khi bỏ tổng tài ra khỏi dàn ý, thì công chúa vẫn có mục tiêu và ít nhất một quyết định đổi hướng truyện.
 - [ ] Khi đọc hồ sơ một nhân vật chính, thì đủ mặt, tóc, dáng, trang phục và một dấu hiệu riêng để họa sĩ vẽ lại giống nhau.
 - [ ] Khi tìm tên nước, tên người trong hồ sơ, thì không trùng triều đại hay nhân vật lịch sử thật. Cách dò: tra từng tên trên Wikipedia tiếng Việt, ghi kết quả vào `setting.md`.
@@ -48,6 +49,9 @@ Thư mục `realm-takeover/`. Luật kể và luật mở đầu: [detective-out
 - "Tôi" kể đúng điều mình biết lúc đó. Dấu hiệu về công chúa vẫn kể ra, nhưng "tôi" hiểu sai.
 - Hài: "tôi" gọi tên việc triều đình bằng từ thương trường, người xưa hiểu theo nghĩa đen. Không cười trên cái chết của dân.
 - Mỗi chương có một hạn chót đang đếm ngược.
+- Mỗi chương có ít nhất một cảnh "sao người này giỏi vậy": "tôi" gỡ một thế bí bằng nghề thời nay, người xung quanh sững sờ, nói ra lời hoặc đổi thái độ. Người nghe hiểu cách gỡ trước khi cảnh kết thúc.
+- Mỗi chương có một hai câu cảm nghĩ thật của "tôi", chen ngắn giữa hành động: bất ngờ vì mình làm được, sợ mà phải giả bình tĩnh, nhớ thời nay. Mẫu: "Ba trăm người nhìn tôi như nhìn thần tiên. Thật ra tay tôi đang run. Tôi cũng không ngờ là nó hiệu quả."
+- Cảm nghĩ đổi theo truyện: tập 1 bất ngờ và đắc ý, tập 2 quen được tung hô nên chủ quan, tập 3 biết sợ sai.
 - "Tôi" không biết chế súng, thuốc nổ. Chỉ có bốn món: đọc hợp đồng, sổ sách, kho vận, mặc cả.
 
 #### Core idea
