@@ -12,6 +12,8 @@ Hai nơi: một phòng họp thời nay, và bảy nước cổ đại hư cấu
 
 ## Bảy nước
 
+Hoàng tộc nước Sóc mang họ Huyền.
+
 | Nước | Địa thế | Có gì | Thiếu gì | Nhìn là nhận ra |
 | --- | --- | --- | --- | --- |
 | Nhạn | Giữa bản đồ, ngã ba mọi con đường | Đường sá | Tiền, gạo, quân | Cờ xanh đen, hình cánh nhạn |
@@ -20,7 +22,7 @@ Hai nơi: một phòng họp thời nay, và bảy nước cổ đại hư cấu
 | Sa | Thảo nguyên phía tây bắc | Ngựa | Lương mùa đông | Lều tròn, áo lông |
 | Mộc | Rừng già phía tây | Gỗ, cây thuốc | Người chia việc khi có dịch | Nhà trên cây, sương mù |
 | Thiết | Núi phía đông bắc | Đồng, sắt | Đất trồng | Lò rèn, khói đen |
-| Huyền | Cao nguyên phía bắc | Quân mạnh nhất | Gạo, nhưng giấu | Thành đá đen, cờ đỏ sẫm |
+| Sóc | Cao nguyên phía bắc | Quân mạnh nhất | Gạo, nhưng giấu | Thành đá đen, cờ đỏ sẫm |
 
 ## Địa điểm chính
 
@@ -28,7 +30,7 @@ Hai nơi: một phòng họp thời nay, và bảy nước cổ đại hư cấu
 - **Phòng sổ:** kho sách sau điện, nơi Thừa Uyên và Tiểu Phúc làm việc. Sổ chất tới trần.
 - **Kho chung:** ở biên giới Nhạn và Bình, xây trong tập 1, đầy lúa ở tập 2.
 - **Trấn Bạch Nham:** trấn biên giới phía bắc nước Nhạn, dưới vách đá trắng, 1.200 người. Quê Tiết Hàn Sương.
-- **Thành Hắc Quan:** cửa ngõ phía nam nước Huyền, do Chiêu Dao giữ. Nơi diễn ra trận cuối.
+- **Thành Hắc Quan:** cửa ngõ phía nam nước Sóc, do Chiêu Dao giữ. Nơi diễn ra trận cuối.
 
 ## Lịch truyện
 
@@ -51,13 +53,30 @@ Căng mà buồn cười. Cười vì lối nói thương trường giữa tri�
 
 ## Dò tên
 
-Tìm từng tên trong Wikipedia tiếng Việt ngày 28/12/2026, bằng công cụ tìm kiếm giới hạn ở `vi.wikipedia.org`. Chỉ xem tiêu đề trong khoảng mười kết quả đầu, chưa mở được danh sách nước chư hầu để dò từng dòng.
+Dò ngày 28/12/2026, ai cũng làm lại được:
 
-| Tên | Kết quả |
-| --- | --- |
-| Cố Thừa Uyên, Thẩm Vãn Ninh, Huyền Dạ Liệt, Tiết Hàn Sương, Ôn Thế Khiêm, Nhạn Cảnh Hòa | Không thấy trang nào trùng |
-| Chiêu Dao | Không trùng. Gần giống: Bình Dương Chiêu công chúa đời Đường |
-| Tiểu Phúc | Không thấy nhân vật lịch sử |
-| Nhạn, Sa, Mộc, Thiết, Huyền, Bình | Không thấy trang nước nào trùng tên. Gần giống: nước Trường Sa |
-| Thạch, tên cũ của nước Thiết | Đã đổi, vì sử có Thạch quốc ở Trung Á, liên quan trận Talas |
-| Lam | Không trùng. Gần giống: nước Lâm thời cổ |
+1. Tên nước: tìm từng tên trong [danh sách nước chư hầu thời Chu](https://vi.wikipedia.org/wiki/Danh_sách_nước_chư_hầu_thời_Chu) và [các nhà nước Trung Quốc cổ đại](https://vi.wikipedia.org/wiki/Các_nhà_nước_Trung_Quốc_cổ_đại).
+2. Mọi tên: gõ từ khóa vào công cụ tìm kiếm, giới hạn ở `vi.wikipedia.org`, xem tiêu đề mười kết quả đầu.
+
+| Tên | Từ khóa ở bước 2 | Kết quả |
+| --- | --- | --- |
+| Nhạn | Nhạn (nước) | Không trùng |
+| Lam | Lam (nước) | Không trùng. Gần giống: [Lâm (nước)](https://vi.wikipedia.org/wiki/Lâm_(nước)) |
+| Bình | Bình (nước) | Không trùng |
+| Sa | Sa (nước) | Không trùng. Gần giống: [Trường Sa (nước)](https://vi.wikipedia.org/wiki/Trường_Sa_(nước)) |
+| Mộc | Mộc (nước) | Không trùng |
+| Thiết | Thiết (nước) | Không trùng |
+| Sóc | Sóc (nước) | Không trùng. Có núi Sóc, họ Sóc, không có nước Sóc |
+| Cố Thừa Uyên | Cố Thừa Uyên | Không trùng |
+| Thẩm Vãn Ninh | Thẩm Vãn Ninh | Không trùng |
+| Huyền Chiêu Dao | công chúa Chiêu Dao | Không trùng. Gần giống: [Bình Dương Chiêu công chúa](https://vi.wikipedia.org/wiki/Bình_Dương_Chiêu_Công_chúa) |
+| Huyền Dạ Liệt | Huyền Dạ Liệt | Không trùng |
+| Tiết Hàn Sương | Tiết Hàn Sương | Không trùng |
+| Ôn Thế Khiêm | Ôn Thế Khiêm | Không trùng |
+| Nhạn Cảnh Hòa | Nhạn Cảnh Hòa vua | Không trùng |
+| Tiểu Phúc | Tiểu Phúc thái giám | Không trùng nhân vật lịch sử |
+
+Hai tên nước đã bỏ vì trùng nước có thật:
+
+- **Thạch**, nay là Thiết. Trùng Thạch quốc ở Trung Á, xem [trận Talas](https://vi.wikipedia.org/wiki/Trận_Talas).
+- **Huyền**, nay là Sóc. Trùng nước Huyền trong danh sách nước chư hầu thời Chu.

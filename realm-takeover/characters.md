@@ -20,7 +20,7 @@ Mở đầu tập 1:
 
 > "Đóng ấn đi. Đóng xong thì uống chén này."
 >
-> Trước mặt tôi là một tờ giấy bán nước. Bên cạnh là một chén rượu màu xanh. Rượu lành thì không có màu đó.
+> Trước mặt tôi là tờ giấy bán nước, và một chén rượu màu xanh. Rượu lành không có màu đó.
 >
 > Dưới thềm, ba trăm người đang quỳ khóc, gọi tôi là bệ hạ.
 >
@@ -32,9 +32,9 @@ Mở đầu tập 1:
 >
 > Người nói là công chúa nước địch. Áo đỏ. Mắt lạnh. Cô ta châm nhang, cắm ngay trước mũi tôi.
 >
-> Hết nén nhang mà chưa đóng ấn, quân ngoài cổng sẽ tràn vào. Đóng rồi thì tôi uống chén rượu kia. Đằng nào cũng chết.
+> Nhang tàn mà chưa đóng ấn, quân ngoài cổng tràn vào. Đóng rồi thì tôi uống chén kia. Đằng nào cũng chết.
 >
-> Tay tôi run. Tôi giấu nó vào tay áo, rồi làm việc duy nhất mình giỏi.
+> Tôi giấu bàn tay run vào tay áo, rồi làm việc duy nhất mình giỏi.
 >
 > Tôi đọc hợp đồng.
 >
@@ -46,8 +46,6 @@ Mở đầu tập 1:
 >
 > Cả điện nín khóc. Công chúa nhìn tôi, tay siết chặt cây bút.
 >
-> Tôi đẩy chén rượu về phía cô ta.
->
 > "Chưa đọc hết thì chưa ký. Công chúa, cô có biết mình sắp mua phải cái gì không?"
 
 ## Công chúa Huyền Chiêu Dao, 27 tuổi
@@ -57,7 +55,7 @@ Mở đầu tập 1:
 - **Ngoại hình thời cổ:** cùng khuôn mặt, tóc dài tới eo, áo đỏ sẫm viền đen. Mắt phượng, nốt ruồi nhỏ dưới mắt trái.
 - **Dấu hiệu riêng:** cây bút trúc cài sau tai thay trâm. Gõ bút ba nhịp khi bắt được lỗi của người khác.
 - **Tính cách:** sắc sảo, kiên nhẫn, giữ lời tới mức cứng đầu. Giận thì nói nhỏ đi.
-- **Vai trò:** lo mọi hiệp ước của nước Huyền.
+- **Vai trò:** lo mọi hiệp ước của nước Sóc.
 - **Muốn gì:** chặn cuộc chiến của anh trai, giữ mạng dân hai bên. Có Thừa Uyên hay không, cô vẫn làm việc này.
 - **Điều giấu:** nhận ra Thừa Uyên từ tiếng cười ở điều bảy. Đã tráo rượu độc.
 - **Thay đổi:** từ thử anh để trả thù, tới dám tin thêm một lần, nhưng có điều kiện viết ra giấy.
@@ -95,7 +93,7 @@ Mở đầu tập 1:
 - **Ngoại hình:** rất cao, mặt đẹp mà hốc hác, tóc đen dài buộc nửa, giáp đen, áo choàng lông sói.
 - **Dấu hiệu riêng:** sẹo dọc chân mày phải. Đeo túi gạo nhỏ bên hông, ăn cùng khẩu phần với lính.
 - **Tính cách:** kiêu, quyết đoán, giữ quân luật. Thương em gái theo cách ra lệnh.
-- **Vai trò:** thái tử nước Huyền, đối thủ chính.
+- **Vai trò:** thái tử nước Sóc, đối thủ chính.
 - **Điều giấu:** kho lương đã cạn. Ngừng đánh là quân tan.
 - **Giọng nói:** thấp, chậm, không bao giờ nhắc lại câu nào hai lần.
 

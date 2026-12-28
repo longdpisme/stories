@@ -36,7 +36,7 @@ Hồ sơ và dàn ý cho truyện thứ hai, thể loại tổng tài xuyên kh�
 - [x] Khi xem dàn ý một chương bất kỳ, thì có ghi cảnh tổng tài khiến người khác sững sờ, và cảm nghĩ của anh lúc đó.
 - [x] Khi bỏ tổng tài ra khỏi dàn ý, thì công chúa vẫn có mục tiêu và ít nhất một quyết định đổi hướng truyện.
 - [x] Khi đọc hồ sơ một nhân vật chính, thì đủ mặt, tóc, dáng, trang phục và một dấu hiệu riêng để họa sĩ vẽ lại giống nhau.
-- [ ] Khi tìm tên nước, tên người trong hồ sơ, thì không trùng triều đại hay nhân vật lịch sử thật. Cách dò: tra từng tên trên Wikipedia tiếng Việt, ghi kết quả vào [setting.md](../realm-takeover/setting.md).
+- [x] Khi tìm tên nước, tên người trong hồ sơ, thì không trùng triều đại hay nhân vật lịch sử thật. Cách dò: tra từng tên trên Wikipedia tiếng Việt, ghi kết quả vào [setting.md](../realm-takeover/setting.md).
 
 ## Solution
 
@@ -76,18 +76,18 @@ Chủ đề: thâu tóm được thiên hạ thì dễ, giữ được từng ng
 | Nhân vật | Vai trò | Điều giấu |
 | --- | --- | --- |
 | Cố Thừa Uyên, 33 | Người kể. Tổng tài tập đoàn kho vận, chuyên thâu tóm. Nhà nghèo, mười sáu tuổi bốc vác ở kho hàng, đi lên bằng khổ cực. Ở cổ đại là vua nước Nhạn | Không phải vua thật. Vua thật, Nhạn Cảnh Hòa, đã uống thuốc độc đêm trước |
-| Công chúa Huyền Chiêu Dao, 27 | Công chúa nước Huyền, lo việc hiệp ước. Muốn chặn cuộc chiến của anh trai, giữ mạng dân hai bên | Là Thẩm Vãn Ninh, bà chủ công ty Triều Dương |
+| Công chúa Huyền Chiêu Dao, 27 | Công chúa nước Sóc, lo việc hiệp ước. Muốn chặn cuộc chiến của anh trai, giữ mạng dân hai bên | Là Thẩm Vãn Ninh, bà chủ công ty Triều Dương |
 | Tiểu Phúc, 17 | Thái giám giữ sổ, tính nhẩm rất nhanh, hiểu mọi câu theo nghĩa đen. Thành cánh tay phải của Thừa Uyên | Biết vua đã đổi người từ ngày đầu, và chọn ở lại |
 | Tiết Hàn Sương, 38 | Nữ tướng nước Nhạn, nói thẳng, cụt một tai | Quê ở trấn Bạch Nham |
 | Ôn Thế Khiêm, 60 | Thừa tướng nước Nhạn, nhã nhặn | Bán tin cho Huyền Dạ Liệt. Tin rằng hàng sớm thì dân đỡ chết |
-| Huyền Dạ Liệt, 35 | Thái tử nước Huyền, giỏi đánh trận. Đối thủ chính | Kho lương đã cạn, phải đánh để nuôi quân |
+| Huyền Dạ Liệt, 35 | Thái tử nước Sóc, giỏi đánh trận. Đối thủ chính | Kho lương đã cạn, phải đánh để nuôi quân |
 
 Mỗi người phụ kết ở đâu:
 
 - **Tiểu Phúc:** tập 3, trước trận cuối, nói ra mình biết từ ngày đầu và vì sao ở lại: "Vua trước chưa từng hỏi nô tài ăn cơm chưa." Cuối truyện giữ sổ cho cả thiên hạ.
 - **Tiết Hàn Sương:** cuối tập 2 biết chuyện Bạch Nham, trả kiếm, bỏ đi. Tập 3 đi cùng Thừa Uyên cứu người, không nói tha thứ. Cuối truyện nhận giữ điều bảy mới: vua bỏ dân thì bà là người phế vua.
-- **Ôn Thế Khiêm:** tập 1 lộ là kẻ đốt đoàn xe, bị cách chức và giam, Thừa Uyên không giết. Đầu tập 3 Thừa Uyên thả ông, vì thấy mình ở Bạch Nham cũng sai như ông: nhân danh số đông mà bỏ một số người. Ông giao thư của Huyền Dạ Liệt, nhờ đó Thừa Uyên biết quân Huyền sắp hết gạo. Cuối truyện về quê, sống bằng nghề dạy học.
-- **Huyền Dạ Liệt:** thua ở tập 3, mất quyền cầm quân, bị giữ ở nước Huyền. Không bị giết.
+- **Ôn Thế Khiêm:** tập 1 lộ là kẻ đốt đoàn xe, bị cách chức và giam, Thừa Uyên không giết. Đầu tập 3 Thừa Uyên thả ông, vì thấy mình ở Bạch Nham cũng sai như ông: nhân danh số đông mà bỏ một số người. Ông giao thư của Huyền Dạ Liệt, nhờ đó Thừa Uyên biết quân Sóc sắp hết gạo. Cuối truyện về quê, sống bằng nghề dạy học.
+- **Huyền Dạ Liệt:** thua ở tập 3, mất quyền cầm quân, bị giữ ở nước Sóc. Không bị giết.
 
 #### Timeline
 
@@ -110,7 +110,7 @@ Mỗi người phụ kết ở đâu:
 | Sa | Ngựa, đồng cỏ | Đổi lương mùa đông lấy ngựa | Thừa Uyên ở lại làm con tin qua mùa tuyết | Mùa tuyết nào cũng chết đói, xưa nay phải đi cướp |
 | Mộc | Gỗ, cây thuốc | Dập dịch: cách ly, đun nước, phát thuốc theo sổ | Thừa Uyên bệnh nặng, để lỡ tin báo từ Bạch Nham | Có sẵn thầy thuốc, chỉ thiếu người chia việc |
 | Thiết | Đồng, sắt | Bị vây, xin nhập liên minh để được cứu | Thừa Uyên bỏ trấn Bạch Nham làm mồi | Liên minh giữ đường lương |
-| Huyền | Quân mạnh nhất | Quân bỏ gươm vì đói, công chúa đóng cổng với quân, mở cổng cho gạo | Thừa Uyên bỏ quyền làm chủ, ký luật ràng buộc chính mình | Quân Huyền ăn muối Lam, gạo Bình |
+| Sóc | Quân mạnh nhất | Quân bỏ gươm vì đói, công chúa đóng cổng với quân, mở cổng cho gạo | Thừa Uyên bỏ quyền làm chủ, ký luật ràng buộc chính mình | Quân Sóc ăn muối Lam, gạo Bình |
 
 #### Clue trail
 
@@ -128,7 +128,7 @@ Người nghe có thể đoán ra công chúa trước Thừa Uyên.
 
 **Tập 1: Điều thứ bảy.** Mười lăm ngày. Câu mở: "Đóng ấn đi. Đóng xong thì uống chén này."
 
-- Thừa Uyên có một nén nhang để ký giấy bán nước. Anh thấy điều bảy: ai nhận nước Nhạn thì nhận luôn nợ với năm nước. Anh gọi cả năm sứ giả đòi nợ vào điện. Huyền không dám nhận, công chúa phải lui. Hạn mới: mười lăm ngày trả nợ, không thì năm nước chia nhau nước Nhạn.
+- Thừa Uyên có một nén nhang để ký giấy bán nước. Anh thấy điều bảy: ai nhận nước Nhạn thì nhận luôn nợ với năm nước. Anh gọi cả năm sứ giả đòi nợ vào điện. Sóc không dám nhận, công chúa phải lui. Hạn mới: mười lăm ngày trả nợ, không thì năm nước chia nhau nước Nhạn.
 - Kho trống, tướng muốn đánh, thừa tướng muốn hàng. Thừa Uyên kéo được Lam rồi Bình, không cần một đồng tiền mặt nào. Ôn Thế Khiêm đốt đoàn xe lương đầu tiên. Tiểu Phúc dò sổ, lần ra ông. Ông bị giam.
 - Ngày thứ mười lăm, không còn món nợ nào tới hạn: Lam đổi nợ lấy phần thuế đường. Bình nhận vương miện làm vật cầm cố, đổi lấy hợp đồng bán lúa mùa sau và kho chung. Sa, Mộc, Thiết chịu hoãn một năm, vì được bảo đảm bằng muối Lam và gạo Bình. Thừa Uyên hứa trước ba nước Nhạn, Lam, Bình: "Đã vào đây thì không ai bị cắt bỏ."
 - **Nút thắt:** công chúa tới lúc nửa đêm, một mình, xin liên minh để chặn anh trai. Cô nói nhỏ: "Ngươi không phải vua Nhạn. Ta biết từ ngày đầu."
@@ -139,12 +139,12 @@ Người nghe có thể đoán ra công chúa trước Thừa Uyên.
 - Ở Mộc, Thừa Uyên dập được dịch nhưng đổ bệnh. Tin báo quân địch áp sát Bạch Nham nằm trên bàn ba ngày không ai đọc. Khi đọc thì vẫn còn kịp đưa dân đi.
 - Huyền Dạ Liệt vây Thiết. Ba vạn quân của công chúa phải giữ đường lương, không đủ người cứu Thiết. Thay vì đưa dân Bạch Nham đi, Thừa Uyên tính ra cách thắng: bỏ Bạch Nham, trấn biên giới của chính nước Nhạn, 1.200 người, làm mồi. Anh phá lời hứa ở tập 1. Anh giấu cô và Tiết Hàn Sương. Trận thắng, Thiết gia nhập, sáu nước tung hô.
 - Tiết Hàn Sương trả kiếm, bỏ đi. Công chúa cầm danh sách Bạch Nham tới, gõ bút ba nhịp.
-- **Nút thắt:** cô nhắc lại đúng câu anh nói trong phòng họp: "Một nghìn hai trăm người. Chỉ là một dòng trong bảng tính thôi mà." Trong phòng đó chỉ có hai người. Cô bỏ về nước Huyền, mang theo con dấu liên minh.
+- **Nút thắt:** cô nhắc lại đúng câu anh nói trong phòng họp: "Một nghìn hai trăm người. Chỉ là một dòng trong bảng tính thôi mà." Trong phòng đó chỉ có hai người. Cô bỏ về nước Sóc, mang theo con dấu liên minh.
 
 **Tập 3: Người ký tên.** Nối ngay sau tập 2, từ cuối xuân tới cuối hè, rồi trở lại thời nay. Câu mở: "Người phụ nữ tôi yêu vừa bỏ tôi lại với sáu nước sắp vỡ, và cô ấy đúng."
 
-- Liên minh vỡ. Thừa Uyên thả Ôn Thế Khiêm, nhận xấp thư của Huyền Dạ Liệt. Anh bỏ kinh thành, tới nhận lỗi với Tiết Hàn Sương. Hai người đi Bạch Nham. Anh nộp mình làm con tin cho quân Huyền, đổi lấy những người còn sống. Công chúa ép quân Huyền giữ đúng luật con tin, anh được thả. Có người không về được, truyện không xóa tội đó.
-- Huyền Dạ Liệt kéo toàn quân qua thành biên giới nước Huyền, nơi công chúa giữ, để đánh sáu nước. Quân đã hết gạo. Người sáu nước tự mang lương, mang xe tới, vì Thừa Uyên đã nhận lỗi trước mọi người và lấy thân mình đổi dân Bạch Nham. Công chúa tự quyết định: đóng cổng với quân của anh trai, mở cổng cho đoàn xe gạo, ai bỏ gươm thì được ăn. Thừa Uyên đi cùng đoàn xe, nên tận mắt thấy. Quân bỏ gươm, Huyền Dạ Liệt thua.
+- Liên minh vỡ. Thừa Uyên thả Ôn Thế Khiêm, nhận xấp thư của Huyền Dạ Liệt. Anh bỏ kinh thành, tới nhận lỗi với Tiết Hàn Sương. Hai người đi Bạch Nham. Anh nộp mình làm con tin cho quân Sóc, đổi lấy những người còn sống. Công chúa ép quân Sóc giữ đúng luật con tin, anh được thả. Có người không về được, truyện không xóa tội đó.
+- Huyền Dạ Liệt kéo toàn quân qua thành biên giới nước Sóc, nơi công chúa giữ, để đánh sáu nước. Quân đã hết gạo. Người sáu nước tự mang lương, mang xe tới, vì Thừa Uyên đã nhận lỗi trước mọi người và lấy thân mình đổi dân Bạch Nham. Công chúa tự quyết định: đóng cổng với quân của anh trai, mở cổng cho đoàn xe gạo, ai bỏ gươm thì được ăn. Thừa Uyên đi cùng đoàn xe, nên tận mắt thấy. Quân bỏ gươm, Huyền Dạ Liệt thua.
 - Thừa Uyên lên ngôi bằng một bản hợp đồng do cô viết. Điều bảy mới: ai cai trị mà bỏ dân thì mất ngôi. Anh đọc từng chữ rồi mới ký. Anh cầu hôn bằng tờ giấy trắng. Cô đọc kỹ, tự ghi điều kiện, tự nói đồng ý. Đám cưới. Giải nốt chén rượu và điều bảy.
 - **Kết:** Thừa Uyên tỉnh dậy ở phòng họp, bút vẫn chạm giấy. Anh xé hợp đồng, giữ lại 1.200 người. Đối diện, Vãn Ninh gõ bút ba nhịp: "Lần này anh đọc kỹ chưa?"
 
