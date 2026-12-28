@@ -60,9 +60,14 @@ Thư mục `realm-takeover/`. Luật kể và luật mở đầu: [detective-out
 
 #### Core idea
 
-Ở thời nay, Nguyên ép Vi bán công ty vận tải của cha cô, để cắt 1.200 người. Điều bảy trong hợp đồng giấu chuyện cắt người đó. Hai người cùng ngất đi khi bút vừa chạm giấy.
+Ở thời nay, Nguyên ép Vi bán công ty vận tải của cha cô, để cắt 1.200 người. Điều bảy trong hợp đồng giấu chuyện cắt người đó. Trong phòng họp chỉ có hai người. Cả hai cùng ngất đi khi bút vừa chạm giấy.
 
 Nguyên tỉnh dậy trong thân xác một ông vua sắp mất nước. Vi tới trước anh ba năm, trong thân xác công chúa nước mạnh nhất. Anh không biết cô là ai. Cô nhận ra anh từ ngày đầu, nhờ điều bảy: trước khi ngất, cô thấy anh ngã xuống cùng lúc, nên ngờ anh cũng sẽ tới. Suốt ba năm, hiệp ước nào cô cũng giấu một cái bẫy ở đúng điều bảy, như anh từng làm với cô: bên nhận đất nhận luôn nợ. Vừa để chặn anh trai thâu tóm nước nhỏ, vừa để thử. Vua Nhạn bật cười đúng chỗ đó, rồi nói y hệt lời Nguyên: "Chưa đọc hết thì chưa ký."
+
+Chén rượu độc và vua thật:
+
+- Vua Nhạn thật tự uống thuốc độc đêm trước lễ ký, vì không chịu nổi việc bán nước. Tiểu Phúc thấy chén cạn, sáng ra thấy vua mở mắt, nên biết đã đổi người.
+- Chén rượu xanh ở lễ ký là lệnh của Huyền Liệt: vua Nhạn đóng ấn xong thì phải chết. Công chúa mang chén tới, nhưng đã lén đổi thành rượu thuốc vô hại, vì không muốn giết ai.
 
 Chủ đề: thâu tóm được thiên hạ thì dễ, giữ được từng người trong đó mới khó.
 
@@ -76,6 +81,24 @@ Chủ đề: thâu tóm được thiên hạ thì dễ, giữ được từng ng
 | Thiết Lan, 38 | Nữ tướng nước Nhạn, nói thẳng, cụt một tai | Quê ở trấn Đá Trắng |
 | Đỗ Khiêm, 60 | Thừa tướng nước Nhạn, nhã nhặn | Bán tin cho Huyền Liệt. Tin rằng hàng sớm thì dân đỡ chết |
 | Huyền Liệt, 35 | Thái tử nước Huyền, giỏi đánh trận. Đối thủ chính | Kho lương đã cạn, phải đánh để nuôi quân |
+
+Mỗi người phụ kết ở đâu:
+
+- **Tiểu Phúc:** tập 3, trước trận cuối, nói ra mình biết từ ngày đầu và vì sao ở lại: "Vua trước chưa từng hỏi nô tài ăn cơm chưa." Cuối truyện giữ sổ cho cả thiên hạ.
+- **Thiết Lan:** cuối tập 2 biết chuyện Đá Trắng, trả kiếm, bỏ đi. Tập 3 đi cùng Nguyên cứu người, không nói tha thứ. Cuối truyện nhận giữ điều bảy mới: vua bỏ dân thì bà là người phế vua.
+- **Đỗ Khiêm:** tập 1 lộ là kẻ đốt đoàn xe, bị cách chức và giam, Nguyên không giết. Tập 3 ông giao thư của Huyền Liệt, nhờ đó Nguyên biết quân Huyền sắp hết gạo. Cuối truyện về quê, sống bằng nghề dạy học.
+- **Huyền Liệt:** thua ở tập 3, mất quyền cầm quân, bị giữ ở nước Huyền. Không bị giết.
+
+#### Timeline
+
+| Lúc | Việc |
+| --- | --- |
+| Cuối hè, năm thứ nhất | Tập 1: mười lăm ngày. Sa, Mộc, Thạch hoãn nợ một năm |
+| Thu | Tập 2: đính hôn. Bình gặt lúa, đầy kho chung |
+| Đông | Tập 2: Nguyên làm con tin ở Sa |
+| Đầu xuân, năm thứ hai | Tập 2: dịch ở Mộc, trận Thạch, mất Đá Trắng |
+| Cuối xuân, mùa giáp hạt | Tập 3: nối ngay sau tập 2. Cứu Đá Trắng, trận cuối |
+| Cuối hè | Tập 3: đăng cơ, đám cưới. Đúng ngày hết hạn hoãn nợ, nợ các nước được xóa trong hợp đồng chung |
 
 #### Seven states
 
@@ -106,19 +129,19 @@ Người nghe có thể đoán ra công chúa trước Nguyên.
 **Tập 1: Điều thứ bảy.** Mười lăm ngày. Câu mở: "Đóng ấn đi. Đóng xong thì uống chén này."
 
 - Nguyên có một nén nhang để ký giấy bán nước. Anh thấy điều bảy: ai nhận nước Nhạn thì nhận luôn nợ với năm nước. Anh gọi cả năm sứ giả đòi nợ vào điện. Huyền không dám nhận, công chúa phải lui. Hạn mới: mười lăm ngày trả nợ, không thì năm nước chia nhau nước Nhạn.
-- Kho trống, tướng muốn đánh, thừa tướng muốn hàng. Nguyên kéo được Lam rồi Bình, không cần một đồng tiền mặt nào. Có kẻ đốt đoàn xe lương đầu tiên. Tiểu Phúc dò sổ, lần ra Đỗ Khiêm.
+- Kho trống, tướng muốn đánh, thừa tướng muốn hàng. Nguyên kéo được Lam rồi Bình, không cần một đồng tiền mặt nào. Đỗ Khiêm đốt đoàn xe lương đầu tiên. Tiểu Phúc dò sổ, lần ra ông. Ông bị giam.
 - Ngày thứ mười lăm, không còn món nợ nào tới hạn: Lam đổi nợ lấy phần thuế đường. Bình nhận vương miện làm vật cầm cố, đổi lấy hợp đồng bán lúa mùa sau và kho chung. Sa, Mộc, Thạch chịu hoãn một năm, vì được bảo đảm bằng muối Lam và gạo Bình. Nguyên hứa trước ba nước Nhạn, Lam, Bình: "Đã vào đây thì không ai bị cắt bỏ."
 - **Nút thắt:** công chúa tới lúc nửa đêm, một mình, xin liên minh để chặn anh trai. Cô nói nhỏ: "Ngươi không phải vua Nhạn. Ta biết từ ngày đầu."
 
 **Tập 2: Một dòng trong bảng tính.** Từ mùa thu tới mùa xuân. Câu mở: "Ngày đính hôn của tôi, vị hôn thê mang theo ba vạn quân và một bản hợp đồng."
 
 - Đính hôn giả để liên minh. Hai người vừa cãi từng điều khoản vừa kéo được Sa, rồi tới Mộc. Ở Sa, Nguyên phải làm con tin qua mùa tuyết. Đêm tuyết đó, cô kể về cha mình, không nói thật là ở đâu. Anh yêu cô.
-- Ở Mộc, Nguyên dập được dịch nhưng đổ bệnh. Tin báo quân địch áp sát Đá Trắng nằm trên bàn ba ngày không ai đọc.
-- Huyền Liệt vây Thạch. Thiếu quân, Nguyên tính ra cách thắng: bỏ Đá Trắng, trấn biên giới của chính nước Nhạn, 1.200 người, làm mồi. Anh phá lời hứa ở tập 1. Anh giấu cô và Thiết Lan. Trận thắng, Thạch gia nhập, sáu nước tung hô.
-- Cô cầm danh sách Đá Trắng tới, gõ bút ba nhịp.
+- Ở Mộc, Nguyên dập được dịch nhưng đổ bệnh. Tin báo quân địch áp sát Đá Trắng nằm trên bàn ba ngày không ai đọc. Khi đọc thì vẫn còn kịp đưa dân đi.
+- Huyền Liệt vây Thạch. Ba vạn quân của công chúa phải giữ đường lương, không đủ người cứu Thạch. Thay vì đưa dân Đá Trắng đi, Nguyên tính ra cách thắng: bỏ Đá Trắng, trấn biên giới của chính nước Nhạn, 1.200 người, làm mồi. Anh phá lời hứa ở tập 1. Anh giấu cô và Thiết Lan. Trận thắng, Thạch gia nhập, sáu nước tung hô.
+- Thiết Lan trả kiếm, bỏ đi. Công chúa cầm danh sách Đá Trắng tới, gõ bút ba nhịp.
 - **Nút thắt:** cô nhắc lại đúng câu anh nói trong phòng họp: "Một nghìn hai trăm người. Chỉ là một dòng trong bảng tính thôi mà." Trong phòng đó chỉ có hai người. Cô bỏ về nước Huyền, mang theo con dấu liên minh.
 
-**Tập 3: Người ký tên.** Một mùa đông, rồi trở lại thời nay. Câu mở: "Người phụ nữ tôi yêu vừa bỏ tôi lại với sáu nước sắp vỡ, và cô ấy đúng."
+**Tập 3: Người ký tên.** Nối ngay sau tập 2, từ cuối xuân tới cuối hè, rồi trở lại thời nay. Câu mở: "Người phụ nữ tôi yêu vừa bỏ tôi lại với sáu nước sắp vỡ, và cô ấy đúng."
 
 - Liên minh vỡ. Nguyên bỏ kinh thành, tới nhận lỗi với Thiết Lan. Hai người đi Đá Trắng. Anh nộp mình làm con tin cho quân Huyền, đổi lấy những người còn sống. Công chúa ép quân Huyền giữ đúng luật con tin, anh được thả. Có người không về được, truyện không xóa tội đó.
 - Huyền Liệt kéo toàn quân qua thành biên giới nước Huyền, nơi công chúa giữ, để đánh sáu nước. Quân đã hết gạo. Người sáu nước tự mang lương, mang xe tới, vì Nguyên đã nhận lỗi trước mọi người và lấy thân mình đổi dân Đá Trắng. Công chúa tự quyết định: đóng cổng với quân của anh trai, mở cổng cho đoàn xe gạo, ai bỏ gươm thì được ăn. Nguyên đi cùng đoàn xe, nên tận mắt thấy. Quân bỏ gươm, Huyền Liệt thua.
@@ -127,7 +150,7 @@ Người nghe có thể đoán ra công chúa trước Nguyên.
 
 #### Files
 
-- `characters.md`, `setting.md`, `outline.md`: như [foundation.md#solution](foundation.md#solution). Đoạn mở mẫu nằm trong `characters.md`, như truyện trước.
+- `characters.md`, `setting.md`, `outline.md`: như [foundation.md#solution](foundation.md#solution). Lịch truyện nằm trong `setting.md`. Đoạn mở mẫu nằm trong `characters.md`, như truyện trước.
 - [README.md](../README.md): thêm một dòng vào bảng truyện, nhắc `outline.md` của truyện này lộ cốt truyện.
 - Bảng dấu hiệu nằm trong `outline.md`, ghi tới số chương. Không cần file riêng, vì đây không phải truyện đánh đố.
 
