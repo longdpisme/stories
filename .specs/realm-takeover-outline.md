@@ -52,6 +52,10 @@ Thư mục `realm-takeover/`. Luật kể và luật mở đầu: [detective-out
 - Mỗi chương có ít nhất một cảnh "sao người này giỏi vậy": "tôi" gỡ một thế bí bằng nghề thời nay, người xung quanh sững sờ, nói ra lời hoặc đổi thái độ. Người nghe hiểu cách gỡ trước khi cảnh kết thúc.
 - Mỗi chương có một hai câu cảm nghĩ thật của "tôi", chen ngắn giữa hành động: bất ngờ vì mình làm được, sợ mà phải giả bình tĩnh, nhớ thời nay. Mẫu: "Ba trăm người nhìn tôi như nhìn thần tiên. Thật ra tay tôi đang run. Tôi cũng không ngờ là nó hiệu quả."
 - Cảm nghĩ đổi theo truyện: tập 1 bất ngờ và đắc ý, tập 2 quen được tung hô nên chủ quan, tập 3 biết sợ sai.
+- Mỗi tập có một hai lúc lặng, "tôi" tự hỏi: sao lại là mình, sao lại đổi vào người này. Câu trả lời đổi dần:
+  - Tập 1: "Cả tuổi trẻ tôi đã chịu khổ. Chắc giờ ông trời trả công, cho tôi hưởng ở thời này."
+  - Tập 2: coi thành quả là thứ mình đáng được hưởng. Chính ý nghĩ đó dẫn tới Đá Trắng.
+  - Tập 3: hiểu ra đây không phải phần thưởng, mà là cơ hội làm lại.
 - "Tôi" không biết chế súng, thuốc nổ. Chỉ có bốn món: đọc hợp đồng, sổ sách, kho vận, mặc cả.
 
 #### Core idea
@@ -66,7 +70,7 @@ Chủ đề: thâu tóm được thiên hạ thì dễ, giữ được từng ng
 
 | Nhân vật | Vai trò | Điều giấu |
 | --- | --- | --- |
-| Vũ Gia Nguyên, 33 | Người kể. Tổng tài tập đoàn kho vận, chuyên thâu tóm. Ở cổ đại là vua nước Nhạn | Không phải vua thật. Vua thật đã uống thuốc độc đêm trước |
+| Vũ Gia Nguyên, 33 | Người kể. Tổng tài tập đoàn kho vận, chuyên thâu tóm. Nhà nghèo, mười sáu tuổi bốc vác ở kho hàng, đi lên bằng khổ cực. Ở cổ đại là vua nước Nhạn | Không phải vua thật. Vua thật đã uống thuốc độc đêm trước |
 | Công chúa Chiêu Dao, 27 | Công chúa nước Huyền, lo việc hiệp ước. Muốn chặn cuộc chiến của anh trai, giữ mạng dân hai bên | Là Lê Tường Vi, bà chủ công ty Ánh Dương |
 | Tiểu Phúc, 17 | Thái giám giữ sổ, tính nhẩm rất nhanh, hiểu mọi câu theo nghĩa đen. Thành cánh tay phải của Nguyên | Biết vua đã đổi người từ ngày đầu, và chọn ở lại |
 | Thiết Lan, 38 | Nữ tướng nước Nhạn, nói thẳng, cụt một tai | Quê ở trấn Đá Trắng |
