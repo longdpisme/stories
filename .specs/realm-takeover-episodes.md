@@ -34,7 +34,7 @@ Lời văn cả 3 tập của "Thâu tóm thiên hạ". Người nghe ở lại 
 - Hài giảm dần từ tập 1 tới cuối tập 2, rồi trở lại từ cảnh đoàn xe gạo.
 - Vật nhắc lại qua ba tập: câu "Ngươi ăn cơm chưa?", cái chậu cây, túi gạo nhỏ, vết chai ở gốc ngón cái, tiếng chuông xe lương. Người nghe nhớ bằng vật, không cần nhớ tên nước.
 - Đứa bé làm đổ cháo ở hội cuối chương 1.4 là A Đậu, chưa nêu tên. Tới 2.4 em xưng tên, Thừa Uyên nhận ra em.
-- README: dòng của truyện trỏ tới cả 3 tập, việc tiếp theo là audio.
+- [README.md](../README.md): dòng của truyện trỏ tới cả 3 tập, việc tiếp theo là audio.
 
 #### Dò từ địa phương
 
@@ -48,7 +48,7 @@ LC_ALL=C.UTF-8 grep -nwiE '(hổng|hỏng phải|nè|nghen|tui|tụi|ổng|vầy
 
 - **Hạn chót 3.1 trong dàn ý đổi từ mười ngày thành nửa tháng.** Why: đi tới Bạch Nham, làm con tin ba ngày, đi tiếp sáu ngày, mười ngày không đủ. Rejected: rút ngắn đường đi, vì đoàn xe gạo không kịp tới.
 - **Đứa bé làm đổ cháo ở 1.4 là A Đậu, thêm vào dàn ý.** Why: người nghe đã gặp em trước, nên tin về Bạch Nham ở 2.4 đau hơn. Rejected: để em xuất hiện lần đầu ở 2.4.
-- **Hai chỗ sửa dàn ý trên nằm trong PR này.** Why: An đã duyệt, và lời văn cần khớp dàn ý ngay. Rejected: tách PR riêng, vì `main` sẽ có lúc dàn ý lệch lời văn.
+- **Hai chỗ sửa dàn ý trên nằm trong PR này.** Why: An đã duyệt, và lời văn cần khớp [outline.md](../realm-takeover/outline.md) ngay. Rejected: tách PR riêng, vì `main` sẽ có lúc dàn ý lệch lời văn.
 - **Cả 3 tập một spec, một PR.** Why: An yêu cầu, ba tập nối liền nhau nên sửa một chỗ thấy ngay chỗ khác. Giá phải trả: diff dài, khó review, một tập sai thì cả ba chờ. Rejected: mỗi tập một PR.
 - **Thừa Uyên nói rõ với người nghe là anh đã cầm bút định báo cho Bạch Nham.** Why: anh có lựa chọn thật, nên tội thật. Rejected: giấu tới cảnh tiệc, vì "tôi" không giấu người nghe.
 - **Con số ở Bạch Nham: 260 người mất, 939 người được đổi về, A Đậu chạy thoát.** Why: có mất mát thật, mà vẫn còn người để cứu. Rejected: cứu được hết, vì lỗi sẽ thành nhẹ.
