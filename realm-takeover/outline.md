@@ -36,7 +36,7 @@ Thừa Uyên tới nước Bình, nơi lúa được mùa mà thối ngoài đ�
 
 ### 1.4 Ngày thứ mười lăm
 
-Năm sứ giả ngồi kín điện, quân Sóc chờ ngoài biên giới. Lam và Bình đứng về phía Nhạn. Sa, Mộc, Thiết vẫn đòi tiền. Thừa Uyên hỏi họ thiếu gì nhất, rồi bảo đảm nợ bằng muối Lam và gạo Bình, xin hoãn một năm. Không còn món nợ nào tới hạn, quân Sóc mất cớ vào. Trước dân ba nước, anh hứa: "Đã vào đây thì không ai bị cắt bỏ."
+Năm sứ giả ngồi kín điện, quân Sóc chờ ngoài biên giới. Lam và Bình đứng về phía Nhạn. Sa, Mộc, Thiết vẫn đòi tiền. Thừa Uyên hỏi họ thiếu gì nhất, rồi bảo đảm nợ bằng muối Lam và gạo Bình, xin hoãn một năm. Không còn món nợ nào tới hạn, quân Sóc mất cớ vào. Tối đó dân mở hội. Người trấn Bạch Nham đi bộ bốn ngày tới xem mặt vua, một đứa bé làm đổ bát cháo của anh. Đó là A Đậu, chưa nêu tên. Trước dân ba nước, anh hứa: "Đã vào đây thì không ai bị cắt bỏ."
 
 - **Hạn chót:** mặt trời lặn ngày thứ mười lăm.
 - **Sững sờ:** Hàn Sương quỳ một gối, người chưa từng quỳ: "Mười lăm ngày, không mất một người lính. Thần đánh trận hai mươi năm, chưa thấy ai thắng kiểu này."
