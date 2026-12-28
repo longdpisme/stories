@@ -51,7 +51,7 @@ Từ thu tới đầu xuân. **Câu mở:** "Ngày đính hôn của tôi, vị 
 
 ### 2.1 Hợp đồng đính hôn
 
-Công chúa không nói vì sao cô biết. Anh đoán do mật thám. Cô ra giá: đính hôn giả, ba vạn quân của cô giữ đường lương, đổi lại anh giúp cô chặn chiến tranh. Hai người cãi từng điều khoản trước mặt quan khách, ai cũng tưởng đang tình tứ. Cô ký nháy từng trang, và bắt được lỗi anh cố tình cài ở điều bảy. Giữa tiệc, Huyền Dạ Liệt tới, đòi em gái về.
+Công chúa không nói vì sao cô biết. Anh đoán do mật thám. Cô ra giá: đính hôn giả, ba vạn quân của cô giữ đường lương, đổi lại anh giúp cô chặn chiến tranh. Hai người cãi từng điều khoản trước mặt quan khách, ai cũng tưởng đang tình tứ. Cô ký nháy từng trang (lặp D1), gõ bút ba nhịp (lặp D3) khi bắt được cái bẫy anh cài ở điều bảy (lặp D2). Giữa tiệc, Huyền Dạ Liệt tới, đòi em gái về.
 
 - **Hạn chót:** hết tiệc, Dạ Liệt mang em gái đi.
 - **Sững sờ:** Thừa Uyên đọc to điều khoản: ai phá hôn ước phải nuôi ba vạn quân đó suốt mùa đông. Dạ Liệt im lặng, quay ngựa. Cả tiệc chết lặng: có người vừa khiến thái tử Sóc lùi bước.
@@ -103,7 +103,7 @@ Không có con dấu, sáu nước gọi quân về. Thừa Uyên xuống ngục
 
 ### 3.2 Đổi người
 
-Ở Bạch Nham, quân Sóc giữ những người còn sống. Thừa Uyên nộp mình: một ông vua đổi lấy cả trấn. Dạ Liệt nhận, rồi định giết anh. Công chúa tới, mở hiệp ước con tin mà chính anh trai đã đóng ấn. Điều bảy: con tin tự nộp mình thay dân thì không được giết, sau ba ngày phải thả, bằng không các tướng được quyền rút quân. Các tướng đói lùi lại một bước. Dạ Liệt buộc phải thả.
+Ở Bạch Nham, quân Sóc giữ những người còn sống. Thừa Uyên nộp mình: một ông vua đổi lấy cả trấn. Dạ Liệt nhận, rồi định giết anh. Công chúa tới, mở hiệp ước con tin mà chính anh trai đã đóng ấn. Điều bảy (lặp D2): con tin tự nộp mình thay dân thì không được giết, sau ba ngày phải thả, bằng không các tướng được quyền rút quân. Các tướng đói lùi lại một bước. Dạ Liệt buộc phải thả.
 
 - **Hạn chót:** ba ngày.
 - **Sững sờ:** đêm trong trại, lính Sóc chia không đều nồi cháo loãng, sắp đánh nhau. Anh bày cách chia: người múc lấy bát cuối. Cả trại im, rồi có người lính đưa anh nửa bát của mình.

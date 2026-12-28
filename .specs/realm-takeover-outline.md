@@ -118,9 +118,9 @@ Người nghe có thể đoán ra công chúa trước Thừa Uyên.
 
 | Dấu hiệu | Hiện | Giải |
 | --- | --- | --- |
-| Hiệp ước có chữ ký nháy ở từng trang, như hợp đồng thời nay | Tập 1 | Tập 2 |
-| Điều bảy: bên nhận đất nhận luôn mọi món nợ. Cô cài câu này vào mọi hiệp ước suốt ba năm, chờ một người biết cười | Tập 1 | Tập 3 |
-| Cô gõ bút ba nhịp khi bắt được lỗi của đối phương. Cảnh phòng họp có đúng ba nhịp đó | Tập 1 | Tập 2 |
+| Hiệp ước có chữ ký nháy ở từng trang, như hợp đồng thời nay | Tập 1, 2 | Tập 2 |
+| Điều bảy: bên nhận đất nhận luôn mọi món nợ. Cô cài câu này vào mọi hiệp ước suốt ba năm, chờ một người biết cười | Tập 1, 2, 3 | Tập 3 |
+| Cô gõ bút ba nhịp khi bắt được lỗi của đối phương. Cảnh phòng họp có đúng ba nhịp đó | Tập 1, 2 | Tập 2 |
 | Cô hắt chén rượu độc vào chậu cây. Cây lại xanh tốt, vì cô đã đổi rượu | Tập 1 | Tập 3 |
 | Cô hỏi "anh đọc kỹ chưa", đúng câu bà chủ Triều Dương đã hỏi | Tập 1 | Tập 2 |
 
