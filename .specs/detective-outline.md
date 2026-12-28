@@ -2,7 +2,7 @@
 
 ## Goals
 
-Hồ sơ và dàn ý cho tiểu thuyết trinh thám đầu tiên. Chốt lời giải trước khi viết, để manh mối trong 3 tập không mâu thuẫn. Lời văn từng tập nằm ở các PR sau, mỗi tập một PR.
+Hồ sơ và dàn ý cho tiểu thuyết trinh thám đầu tiên. Chốt lời giải trước khi viết, để manh mối trong 3 tập không mâu thuẫn. Lời văn từng tập có spec riêng: [five-am-bulletin-01.md](five-am-bulletin-01.md), [five-am-bulletin-02.md](five-am-bulletin-02.md), [five-am-bulletin-03.md](five-am-bulletin-03.md).
 
 ### In scope
 
@@ -17,7 +17,7 @@ Hồ sơ và dàn ý cho tiểu thuyết trinh thám đầu tiên. Chốt lời 
 
 ### Out of scope
 
-- Lời văn của các tập.
+- Lời văn của các tập: nằm ở spec của từng tập.
 - Kịch bản audio, kịch bản truyện tranh.
 - Phần 2 của truyện.
 
