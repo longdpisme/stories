@@ -99,10 +99,10 @@ Người nghe có thể đoán ra công chúa trước Nguyên.
 
 - Nguyên có một nén nhang để ký giấy bán nước. Anh thấy điều bảy: ai nhận nước Nhạn thì nhận luôn nợ với năm nước. Anh gọi cả năm sứ giả đòi nợ vào điện. Huyền không dám nhận, công chúa phải lui. Hạn mới: mười lăm ngày trả nợ, không thì năm nước chia nhau nước Nhạn.
 - Kho trống, tướng muốn đánh, thừa tướng muốn hàng. Nguyên đổi nợ lấy phần thuế đường, kéo được Lam rồi Bình. Có kẻ đốt đoàn xe lương đầu tiên. Tiểu Phúc dò sổ, lần ra Đỗ Khiêm.
-- Ngày thứ mười lăm, nợ xong. Nguyên hứa trước ba nước: "Đã vào đây thì không ai bị cắt bỏ."
+- Ngày thứ mười lăm, không còn món nợ nào tới hạn: Lam, Bình đã đổi nợ lấy phần. Sa, Mộc, Thạch chịu hoãn một năm, vì được bảo đảm bằng muối Lam và gạo Bình. Nguyên hứa trước ba nước Nhạn, Lam, Bình: "Đã vào đây thì không ai bị cắt bỏ."
 - **Nút thắt:** công chúa tới lúc nửa đêm, một mình, xin liên minh để chặn anh trai. Cô nói nhỏ: "Ngươi không phải vua Nhạn. Ta biết từ ngày đầu."
 
-**Tập 2: Một dòng trong bảng tính.** Từ mùa thu tới mùa xuân. Câu mở: "Ngày cưới của tôi, cô dâu mang theo ba vạn quân và một bản hợp đồng."
+**Tập 2: Một dòng trong bảng tính.** Từ mùa thu tới mùa xuân. Câu mở: "Ngày đính hôn của tôi, vị hôn thê mang theo ba vạn quân và một bản hợp đồng."
 
 - Đính hôn giả để liên minh. Hai người vừa cãi từng điều khoản vừa kéo được Sa và Mộc. Đêm tuyết ở Sa, cô kể về cha mình, không nói thật là ở đâu. Anh yêu cô.
 - Huyền Liệt vây Thạch. Thiếu quân, Nguyên tính ra cách thắng: bỏ trấn Đá Trắng, 1.200 người, làm mồi. Anh giấu cô và Thiết Lan. Trận thắng, Thạch gia nhập, sáu nước tung hô.
@@ -112,7 +112,7 @@ Người nghe có thể đoán ra công chúa trước Nguyên.
 **Tập 3: Người ký tên.** Một mùa đông, rồi trở lại thời nay. Câu mở: "Người phụ nữ tôi yêu vừa tuyên chiến với tôi, và cô ấy đúng."
 
 - Liên minh vỡ. Nguyên bỏ kinh thành, tự đi Đá Trắng cùng Thiết Lan, dùng mạng mình đổi lấy những người còn sống. Có người không về được, truyện không xóa tội đó.
-- Huyền Liệt kéo toàn quân tới. Người của các nước tự mang lương, mang xe tới cứu, vì lời hứa đã được giữ. Quân Huyền hết gạo. Công chúa tự quyết định mở cổng thành cho gạo vào, không cho quân vào. Quân bỏ gươm, Huyền Liệt thua.
+- Huyền Liệt kéo toàn quân tới. Nguyên từ Đá Trắng trở về, có mặt dưới chân thành, nên tận mắt thấy trận cuối. Người của các nước tự mang lương, mang xe tới cứu, vì lời hứa đã được giữ. Quân Huyền hết gạo. Công chúa tự quyết định mở cổng thành cho gạo vào, không cho quân vào. Quân bỏ gươm, Huyền Liệt thua.
 - Nguyên lên ngôi bằng một bản hợp đồng do cô viết. Điều bảy mới: ai cai trị mà bỏ dân thì mất ngôi. Anh đọc từng chữ rồi mới ký. Anh cầu hôn bằng tờ giấy trắng. Cô đọc kỹ, tự ghi điều kiện, tự nói đồng ý. Đám cưới. Giải nốt chén rượu và điều bảy.
 - **Kết:** Nguyên tỉnh dậy ở phòng họp, bút vẫn chạm giấy. Anh xé hợp đồng, giữ lại 1.200 người. Đối diện, Vi gõ bút ba nhịp: "Lần này anh đọc kỹ chưa?"
 
@@ -128,4 +128,4 @@ Người nghe có thể đoán ra công chúa trước Nguyên.
 - **Nguyên phạm lỗi thật ở Đá Trắng.** Why: anh lặp lại đúng tội cũ, nên thay đổi ở tập 3 mới đáng tin. Rejected: chỉ là hiểu lầm, vì cô giận sẽ vô lý.
 - **Thắng bằng lương thực và hợp đồng.** Why: hợp nghề của Nguyên, khác các truyện xuyên không chế súng. Rejected: vũ khí hiện đại, vì tổng tài không biết làm.
 - **Kết ở thời nay, cả hai còn nhớ.** Why: khép đúng cảnh mở, trả xong món nợ với người thật. Rejected: ở lại cổ đại, vì 1.200 người kia không ai cứu.
-- **Ba nước gộp nhanh trong tập 2.** Why: 90 phút không đủ kể kỹ cả bảy nước. Giá phải trả: Sa và Mộc chỉ có một cảnh chính mỗi nước.
+- **Sa và Mộc gộp nhanh trong tập 2.** Why: 90 phút không đủ kể kỹ cả bảy nước, tập 2 dành chỗ cho Thạch và Đá Trắng. Giá phải trả: Sa và Mộc chỉ có một cảnh chính mỗi nước. Rejected: bớt còn năm nước, vì An đã chọn bảy.
