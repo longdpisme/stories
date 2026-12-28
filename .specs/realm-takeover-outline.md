@@ -36,7 +36,7 @@ Hồ sơ và dàn ý cho truyện thứ hai, thể loại tổng tài xuyên kh�
 - [x] Khi xem dàn ý một chương bất kỳ, thì có ghi cảnh tổng tài khiến người khác sững sờ, và cảm nghĩ của anh lúc đó.
 - [x] Khi bỏ tổng tài ra khỏi dàn ý, thì công chúa vẫn có mục tiêu và ít nhất một quyết định đổi hướng truyện.
 - [x] Khi đọc hồ sơ một nhân vật chính, thì đủ mặt, tóc, dáng, trang phục và một dấu hiệu riêng để họa sĩ vẽ lại giống nhau.
-- [x] Khi tìm tên nước, tên người trong hồ sơ, thì không trùng triều đại hay nhân vật lịch sử thật. Cách dò: tra từng tên trên Wikipedia tiếng Việt, ghi kết quả vào `setting.md`.
+- [ ] Khi tìm tên nước, tên người trong hồ sơ, thì không trùng triều đại hay nhân vật lịch sử thật. Cách dò: tra từng tên trên Wikipedia tiếng Việt, ghi kết quả vào [setting.md](../realm-takeover/setting.md).
 
 ## Solution
 
@@ -44,7 +44,7 @@ Phần này lộ toàn bộ truyện.
 
 ### Approach
 
-Thư mục `realm-takeover/`. Luật kể và luật mở đầu: [detective-outline.md#narration](detective-outline.md#narration). Riêng truyện này:
+Thư mục [realm-takeover/](../realm-takeover/). Luật kể và luật mở đầu: [detective-outline.md#narration](detective-outline.md#narration). Riêng truyện này:
 
 - "Tôi" kể đúng điều mình biết lúc đó. Dấu hiệu về công chúa vẫn kể ra, nhưng "tôi" hiểu sai.
 - Hài: "tôi" gọi tên việc triều đình bằng từ thương trường, người xưa hiểu theo nghĩa đen. Không cười trên cái chết của dân.
@@ -150,9 +150,9 @@ Người nghe có thể đoán ra công chúa trước Thừa Uyên.
 
 #### Files
 
-- `characters.md`, `setting.md`, `outline.md`: như [foundation.md#solution](foundation.md#solution). Lịch truyện nằm trong `setting.md`. Đoạn mở mẫu nằm trong `characters.md`, như truyện trước.
-- [README.md](../README.md): thêm một dòng vào bảng truyện, nhắc `outline.md` của truyện này lộ cốt truyện.
-- Bảng dấu hiệu nằm trong `outline.md`, ghi tới số chương. Không cần file riêng, vì đây không phải truyện đánh đố.
+- [characters.md](../realm-takeover/characters.md), [setting.md](../realm-takeover/setting.md), [outline.md](../realm-takeover/outline.md): như [foundation.md#solution](foundation.md#solution). Lịch truyện nằm trong [setting.md](../realm-takeover/setting.md). Đoạn mở mẫu nằm trong [characters.md](../realm-takeover/characters.md), như truyện trước.
+- [README.md](../README.md): thêm một dòng vào bảng truyện, nhắc [outline.md](../realm-takeover/outline.md) của truyện này lộ cốt truyện.
+- Bảng dấu hiệu nằm trong [outline.md](../realm-takeover/outline.md), ghi tới số chương. Không cần file riêng, vì đây không phải truyện đánh đố.
 
 ### Decisions
 
