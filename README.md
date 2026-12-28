@@ -8,7 +8,7 @@ Truyện viết cùng AI, từng tập một, qua hỏi đáp. Bản chữ viế
 
 | Truyện | Thể loại | Đang ở đâu | Việc tiếp theo |
 | --- | --- | --- | --- |
-| [Bản tin năm giờ](five-am-bulletin/) | Trinh thám, 3 tập | Đổi dàn ý từ 10 tập còn 3. [Tập 1](five-am-bulletin/episodes/01.md) đang là bản theo dàn ý cũ | Viết lại tập 1 theo [outline.md](five-am-bulletin/outline.md) |
+| [Bản tin năm giờ](five-am-bulletin/) | Trinh thám, 3 tập | Đủ 3 tập: [01.md](five-am-bulletin/episodes/01.md), `02.md`, [03.md](five-am-bulletin/episodes/03.md) trong [episodes](five-am-bulletin/episodes/) | Chuyển thể audio |
 
 Mỗi PR viết xong một tập thì sửa dòng của truyện đó trong bảng.
 
