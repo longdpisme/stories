@@ -2,13 +2,14 @@
 
 Truyện viết cùng AI, từng tập một, qua hỏi đáp. Bản chữ viết trước. Audio và truyện tranh chuyển thể từ bản chữ.
 
-**Lưu ý:** thư mục mỗi truyện có lời giải. Đừng mở `truth.md`, `clues.md`, `outline.md` nếu muốn tự đoán.
+**Lưu ý:** thư mục mỗi truyện có lời giải. Đừng mở `truth.md`, `clues.md`, `outline.md` nếu muốn tự đoán. [realm-takeover/outline.md](realm-takeover/outline.md) và [realm-takeover/characters.md](realm-takeover/characters.md) cũng lộ hết cốt truyện.
 
 ## Danh sách truyện
 
 | Truyện | Thể loại | Đang ở đâu | Việc tiếp theo |
 | --- | --- | --- | --- |
 | [Bản tin năm giờ](five-am-bulletin/) | Trinh thám, 3 tập | Đủ 3 tập: [01.md](five-am-bulletin/episodes/01.md), [02.md](five-am-bulletin/episodes/02.md), [03.md](five-am-bulletin/episodes/03.md) | Chuyển thể audio |
+| [Thâu tóm thiên hạ](realm-takeover/) | Tổng tài xuyên không, 3 tập | Xong hồ sơ, dàn ý | Viết tập 1 |
 
 Mỗi PR viết xong một tập thì sửa dòng của truyện đó trong bảng.
 
