@@ -49,7 +49,7 @@ README.md              danh sách truyện, tập đang viết, việc tiếp th
 
 - Truyện cần thêm file riêng thì thêm trong thư mục của nó. Trinh thám có thêm lời giải và bảng manh mối.
 - Audio và truyện tranh sau này: thư mục con `audio/`, `comic/` trong cùng truyện, dùng chung hồ sơ.
-- Mỗi tập là một feature, có spec riêng: AI hỏi, An chọn, AI viết, An duyệt. Mặc định mỗi tập một PR. An yêu cầu viết liền nhiều tập thì gộp một PR được.
+- Mỗi tập là một feature, một PR: AI hỏi, An chọn, AI viết, An duyệt.
 - Đếm độ dài: `wc -w <story>/episodes/01.md`. Tiếng Việt viết rời từng tiếng, nên số từ là số tiếng.
 
 ### Decisions
