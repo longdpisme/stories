@@ -36,7 +36,7 @@ Thừa Uyên tới nước Bình, nơi lúa được mùa mà thối ngoài đ�
 
 ### 1.4 Ngày thứ mười lăm
 
-Năm sứ giả ngồi kín điện, quân Sóc chờ ngoài biên giới. Lam và Bình đứng về phía Nhạn. Sa, Mộc, Thiết vẫn đòi tiền. Thừa Uyên hỏi họ thiếu gì nhất, rồi bảo đảm nợ bằng muối Lam và gạo Bình, xin hoãn một năm. Không còn món nợ nào tới hạn, quân Sóc mất cớ vào. Trước dân ba nước, anh hứa: "Đã vào đây thì không ai bị cắt bỏ."
+Năm sứ giả ngồi kín điện, quân Sóc chờ ngoài biên giới. Lam và Bình đứng về phía Nhạn. Sa, Mộc, Thiết vẫn đòi tiền. Thừa Uyên hỏi họ thiếu gì nhất, rồi bảo đảm nợ bằng muối Lam và gạo Bình, xin hoãn một năm. Không còn món nợ nào tới hạn, quân Sóc mất cớ vào. Tối đó dân mở hội. Người trấn Bạch Nham đi bộ bốn ngày tới xem mặt vua, một đứa bé làm đổ bát cháo của anh. Đó là A Đậu, chưa nêu tên. Trước dân ba nước, anh hứa: "Đã vào đây thì không ai bị cắt bỏ."
 
 - **Hạn chót:** mặt trời lặn ngày thứ mười lăm.
 - **Sững sờ:** Hàn Sương quỳ một gối, người chưa từng quỳ: "Mười lăm ngày, không mất một người lính. Thần đánh trận hai mươi năm, chưa thấy ai thắng kiểu này."
@@ -96,7 +96,7 @@ Nối ngay sau tập 2, từ cuối xuân tới cuối hè, rồi thời nay. **
 
 Không có con dấu, sáu nước gọi quân về. Thừa Uyên xuống ngục gặp Ôn Thế Khiêm. "Ông bán nước vì nghĩ số đông sẽ sống. Tôi bỏ Bạch Nham cũng vì nghĩ vậy." Anh mở cửa ngục. Ông lão đưa anh xấp thư của Huyền Dạ Liệt: lá nào cũng hỏi gạo. Quân Sóc sắp đói. Triều thần khuyên cứ chờ địch chết đói. Nhưng địch đói thì tù binh Bạch Nham chết trước. Tiểu Phúc nói ra mình biết anh không phải vua từ sáng đầu tiên, và vì sao vẫn ở lại.
 
-- **Hạn chót:** mười ngày nữa quân Sóc hết gạo.
+- **Hạn chót:** nửa tháng nữa quân Sóc hết gạo.
 - **Sững sờ:** trước cả triều, anh tự đọc tội mình, từng cái tên trong danh sách. Không ai từng thấy vua nhận lỗi. Có người già bật khóc.
 - **Cảm nghĩ:** "Tôi tưởng nói ra sẽ mất hết. Không ngờ người đầu tiên đứng dậy lại là ông già nấu bếp."
 - **Bước ngoặt:** anh tháo trâm vua, một mình lên đường tới Bạch Nham. Ngoài cổng thành, Hàn Sương đã ngồi sẵn trên ngựa: "Ta không đi vì ngươi."

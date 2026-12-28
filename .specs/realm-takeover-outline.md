@@ -20,7 +20,7 @@ Hồ sơ và dàn ý cho truyện thứ hai, thể loại tổng tài xuyên kh�
 
 ### Out of scope
 
-- Lời văn của các tập: mỗi tập một spec, một PR, sau khi dàn ý được duyệt.
+- Lời văn của các tập: xem [realm-takeover-episodes.md](realm-takeover-episodes.md).
 - Thu audio.
 - Kịch bản và tranh của bản truyện tranh: làm sau khi xong 3 tập.
 - Cảnh nóng, tả máu me.
