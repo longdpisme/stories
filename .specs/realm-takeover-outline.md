@@ -62,7 +62,7 @@ Thư mục `realm-takeover/`. Luật kể và luật mở đầu: [detective-out
 
 Ở thời nay, Nguyên ép Vi bán công ty vận tải của cha cô, để cắt 1.200 người. Điều bảy trong hợp đồng giấu chuyện cắt người đó. Hai người cùng ngất đi khi bút vừa chạm giấy.
 
-Nguyên tỉnh dậy trong thân xác một ông vua sắp mất nước. Vi tới trước anh ba năm, trong thân xác công chúa nước mạnh nhất. Anh không biết cô là ai. Cô nhận ra anh từ ngày đầu.
+Nguyên tỉnh dậy trong thân xác một ông vua sắp mất nước. Vi tới trước anh ba năm, trong thân xác công chúa nước mạnh nhất. Anh không biết cô là ai. Cô nhận ra anh từ ngày đầu, nhờ điều bảy: trước khi ngất, cô thấy anh ngã xuống cùng lúc, nên ngờ anh cũng sẽ tới. Suốt ba năm cô chép điều bảy của phòng họp vào mọi hiệp ước, vừa để chặn anh trai nuốt nước nhỏ, vừa để thử. Vua Nhạn bật cười đúng chỗ đó, rồi nói y hệt lời Nguyên: "Chưa đọc hết thì chưa ký."
 
 Chủ đề: thâu tóm được thiên hạ thì dễ, giữ được từng người trong đó mới khó.
 
@@ -83,7 +83,7 @@ Chủ đề: thâu tóm được thiên hạ thì dễ, giữ được từng ng
 | --- | --- | --- | --- | --- |
 | Nhạn | Ngã ba đường, nợ ngập đầu | Nước của Nguyên | Mất ngai nếu trễ nợ | |
 | Lam | Muối, cảng sông | Đổi nợ lấy phần thuế đường | Mười năm chia nửa thuế đường | Chủ nợ thà có phần còn hơn mất trắng |
-| Bình | Lúa gạo | Trả trước tiền mùa sau, xây kho chung | Cầm cố vương miện | Lúa được mùa thối ngoài đồng vì thiếu kho, thiếu xe |
+| Bình | Lúa gạo | Cam kết mua lúa mùa sau, xây kho chung | Cầm cố vương miện | Lúa được mùa thối ngoài đồng vì thiếu kho, thiếu xe |
 | Sa | Ngựa, đồng cỏ | Đổi lương mùa đông lấy ngựa | Nguyên ở lại làm con tin qua mùa tuyết | Mùa tuyết nào cũng chết đói, xưa nay phải đi cướp |
 | Mộc | Gỗ, cây thuốc | Dập dịch: cách ly, đun nước, phát thuốc theo sổ | Nguyên bệnh nặng, để lỡ tin báo từ Đá Trắng | Có sẵn thầy thuốc, chỉ thiếu người chia việc |
 | Thạch | Đồng, sắt | Bị vây, xin nhập liên minh để được cứu | Nguyên bỏ trấn Đá Trắng làm mồi | Liên minh giữ đường lương |
@@ -106,27 +106,29 @@ Người nghe có thể đoán ra công chúa trước Nguyên.
 **Tập 1: Điều thứ bảy.** Mười lăm ngày. Câu mở: "Đóng ấn đi. Đóng xong thì uống chén này."
 
 - Nguyên có một nén nhang để ký giấy bán nước. Anh thấy điều bảy: ai nhận nước Nhạn thì nhận luôn nợ với năm nước. Anh gọi cả năm sứ giả đòi nợ vào điện. Huyền không dám nhận, công chúa phải lui. Hạn mới: mười lăm ngày trả nợ, không thì năm nước chia nhau nước Nhạn.
-- Kho trống, tướng muốn đánh, thừa tướng muốn hàng. Nguyên đổi nợ lấy phần thuế đường, kéo được Lam rồi Bình. Có kẻ đốt đoàn xe lương đầu tiên. Tiểu Phúc dò sổ, lần ra Đỗ Khiêm.
-- Ngày thứ mười lăm, không còn món nợ nào tới hạn: Lam, Bình đã đổi nợ lấy phần. Sa, Mộc, Thạch chịu hoãn một năm, vì được bảo đảm bằng muối Lam và gạo Bình. Nguyên hứa trước ba nước Nhạn, Lam, Bình: "Đã vào đây thì không ai bị cắt bỏ."
+- Kho trống, tướng muốn đánh, thừa tướng muốn hàng. Nguyên kéo được Lam rồi Bình, không cần một đồng tiền mặt nào. Có kẻ đốt đoàn xe lương đầu tiên. Tiểu Phúc dò sổ, lần ra Đỗ Khiêm.
+- Ngày thứ mười lăm, không còn món nợ nào tới hạn: Lam đổi nợ lấy phần thuế đường. Bình nhận vương miện làm vật cầm cố, đổi lấy hợp đồng bán lúa mùa sau và kho chung. Sa, Mộc, Thạch chịu hoãn một năm, vì được bảo đảm bằng muối Lam và gạo Bình. Nguyên hứa trước ba nước Nhạn, Lam, Bình: "Đã vào đây thì không ai bị cắt bỏ."
 - **Nút thắt:** công chúa tới lúc nửa đêm, một mình, xin liên minh để chặn anh trai. Cô nói nhỏ: "Ngươi không phải vua Nhạn. Ta biết từ ngày đầu."
 
 **Tập 2: Một dòng trong bảng tính.** Từ mùa thu tới mùa xuân. Câu mở: "Ngày đính hôn của tôi, vị hôn thê mang theo ba vạn quân và một bản hợp đồng."
 
-- Đính hôn giả để liên minh. Hai người vừa cãi từng điều khoản vừa kéo được Sa và Mộc. Đêm tuyết ở Sa, cô kể về cha mình, không nói thật là ở đâu. Anh yêu cô.
-- Huyền Liệt vây Thạch. Thiếu quân, Nguyên tính ra cách thắng: bỏ trấn Đá Trắng, 1.200 người, làm mồi. Anh giấu cô và Thiết Lan. Trận thắng, Thạch gia nhập, sáu nước tung hô.
+- Đính hôn giả để liên minh. Hai người vừa cãi từng điều khoản vừa kéo được Sa, rồi tới Mộc. Ở Sa, Nguyên phải làm con tin qua mùa tuyết. Đêm tuyết đó, cô kể về cha mình, không nói thật là ở đâu. Anh yêu cô.
+- Ở Mộc, Nguyên dập được dịch nhưng đổ bệnh. Tin báo quân địch áp sát Đá Trắng nằm trên bàn ba ngày không ai đọc.
+- Huyền Liệt vây Thạch. Thiếu quân, Nguyên tính ra cách thắng: bỏ Đá Trắng, trấn biên giới của chính nước Nhạn, 1.200 người, làm mồi. Anh phá lời hứa ở tập 1. Anh giấu cô và Thiết Lan. Trận thắng, Thạch gia nhập, sáu nước tung hô.
 - Cô cầm danh sách Đá Trắng tới, gõ bút ba nhịp.
 - **Nút thắt:** cô nhắc lại đúng câu anh nói trong phòng họp: "Một nghìn hai trăm người. Chỉ là một dòng trong bảng tính thôi mà." Trong phòng đó chỉ có hai người. Cô bỏ đi, mang theo con dấu liên minh.
 
 **Tập 3: Người ký tên.** Một mùa đông, rồi trở lại thời nay. Câu mở: "Người phụ nữ tôi yêu vừa tuyên chiến với tôi, và cô ấy đúng."
 
 - Liên minh vỡ. Nguyên bỏ kinh thành, tự đi Đá Trắng cùng Thiết Lan, dùng mạng mình đổi lấy những người còn sống. Có người không về được, truyện không xóa tội đó.
-- Huyền Liệt kéo toàn quân tới. Nguyên từ Đá Trắng trở về, có mặt dưới chân thành, nên tận mắt thấy trận cuối. Người của các nước tự mang lương, mang xe tới cứu, vì lời hứa đã được giữ. Quân Huyền hết gạo. Công chúa tự quyết định mở cổng thành cho gạo vào, không cho quân vào. Quân bỏ gươm, Huyền Liệt thua.
+- Huyền Liệt kéo toàn quân tới. Nguyên từ Đá Trắng trở về, có mặt dưới chân thành, nên tận mắt thấy trận cuối. Người của các nước tự mang lương, mang xe tới cứu, vì Nguyên đã nhận lỗi trước mọi người và lấy mạng mình đổi những người ở Đá Trắng. Quân Huyền hết gạo. Công chúa tự quyết định mở cổng thành cho gạo vào, không cho quân vào. Quân bỏ gươm, Huyền Liệt thua.
 - Nguyên lên ngôi bằng một bản hợp đồng do cô viết. Điều bảy mới: ai cai trị mà bỏ dân thì mất ngôi. Anh đọc từng chữ rồi mới ký. Anh cầu hôn bằng tờ giấy trắng. Cô đọc kỹ, tự ghi điều kiện, tự nói đồng ý. Đám cưới. Giải nốt chén rượu và điều bảy.
 - **Kết:** Nguyên tỉnh dậy ở phòng họp, bút vẫn chạm giấy. Anh xé hợp đồng, giữ lại 1.200 người. Đối diện, Vi gõ bút ba nhịp: "Lần này anh đọc kỹ chưa?"
 
 #### Files
 
 - `characters.md`, `setting.md`, `outline.md`: như [foundation.md#solution](foundation.md#solution). Đoạn mở mẫu nằm trong `characters.md`, như truyện trước.
+- [README.md](../README.md): thêm một dòng vào bảng truyện, nhắc `outline.md` của truyện này lộ cốt truyện.
 - Bảng dấu hiệu nằm trong `outline.md`, ghi tới số chương. Không cần file riêng, vì đây không phải truyện đánh đố.
 
 ### Decisions
